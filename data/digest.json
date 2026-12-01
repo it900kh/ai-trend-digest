@@ -1,7 +1,111 @@
 {
-  "updatedAt": "2026-11-30T03:09:14.223Z",
+  "updatedAt": "2026-12-01T10:26:11.821Z",
   "count": 100,
   "items": [
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "summary": "AIが、まるで人間のように経験を積み、関係を築き、物語を作り出す仮想社会の実現を目指す研究です。このAIは、出来事や人々の行動が時間とともにどう影響し合うかを理解し、視聴者が介入できる、変化し続ける物語を生み出します。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "published": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "summary": "AIは、様々な場面で活躍する「エージェント」となり、私たちの生活を支えています。しかし、外部の信頼できない情報によって、AIが意図しない行動をとる危険性がありました。\nこの新技術「TRIDENT」は、AIを3つのAI（文章を作るAI）に分け、信頼できない情報がAIの行動に与える影響を制限することで、安全性を高めます。\nこれにより、AIは安全に学習しながら、攻撃に強く、より多くのタスクをこなせるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "published": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "summary": "AIが文章を作る能力を調べる実験で、過去の研究結果が別のAI（Qwen3-4B）でも再現できるか試したところ、効果が限定的であることがわかりました。この結果は、AIの学習方法の改良に役立つ可能性があります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "published": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "summary": "AI（人工知能）が「文字の並び替え」のような、例えを使って考える能力について、5つの最新AIモデルをテストした結果、GPT-5.4が一番成績が良かったです。AIごとに得意不得意があることや、AIに考えさせる「頑張り度」で結果が変わることが分かりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "published": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "Hugging Faceの公開によると、2026年秋のオープンソースAI（みんなが使えるAI技術）の利用は、以前にも増して活発になっています。特に、研究者や開発者が新しいAIモデル（AIの型）を共有し、改良する動きが加速しており、AIの進化がより速く、そしてみんなのものになっていくことが期待されます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "2026-11-30T22:15:02.000Z"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "summary": "AI（人工知能）の「エージェント」（自律的に動くAI）が、プログラムを作る仕事（ソフトウェアエンジニアリング）を大きく変えようとしています。Googleの新しいAI「Gemini 4」などが、まるで人間のように考えてコードを生成したり、問題を解決したりできるようになってきています。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published": "2026-11-30T17:00:00.000Z"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "「Olmicro」という新しいAIモデルが公開されました。これは、学習や利用に必要なコンピューターの性能が低くても動く、小さくて効率の良いAIです。みんなで開発を進める「オープンソース」で作られているのが特徴です。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published": "2026-11-30T16:17:39.000Z"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "文章と画像を同時に理解できる「Granite Docling V2」というAIが登場しました。これを使えば、紙の書類をスキャンしてPDFにしたものを、AIが自動で編集できる文書に変換してくれます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published": "2026-11-30T15:10:01.000Z"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Google検索の利用履歴をAIの学習に使われるかどうか、自分で選べるようになりました。検索や地図、買い物の履歴を残したまま、AIの学習から外れる設定が追加され、自分のデータをより細かく管理できるようになります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "AIがもっと賢くなるための新しい方法「AutoFA」が開発されました。これは、AIが苦手な部分を自動で見つけて、そこをピンポイントで教え直す技術です。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published": "2026-11-30T13:56:10.000Z"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "summary": "おもちゃ箱をひっくり返したようなAIの最前線！「Edge AI」という、インターネットにつながらなくてもスマホや家電でAIが動く技術が、まるで不思議の国のように次々と新しい応用を生んでいます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published": "2026-11-30T11:16:32.000Z"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "AIが、お店のウェブサイトを訪れたお客さん一人ひとりに合わせて、まるで人間のように自動で接客してくれるようになりました。これにより、企業は、お客さんがどんな情報を見ているか、どんなことに興味があるかを感じ取り、最適な情報を提供できるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "小さな会社がお客さんを助けながら新しいサービスも開発できるよう、AIがやるべきことや確認を整理してくれる「サイバーコーチ」が作られました。これにより、チームは効率的に仕事を進められます。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published": "2026-11-30T00:00:00.000Z"
+    },
     {
       "title": "Context Scaling: A New Frontier of AI Scaling",
       "summary": "AIが「状況を理解」して賢く動くためには、たくさんの情報（文脈）をうまく扱えるようにすることが大切だという新しい考え方です。これにより、AIが間違った判断をするのを減らし、より正確で安全なシステムを作るための研究が進みます。",
@@ -697,110 +801,6 @@
       "category": "product",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
       "published": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "summary": "AI（人工知能）を使って、NATO（北大西洋条約機構）とその協力国がサイバー攻撃に強くなるための取り組みを紹介。AIで「弱点を見つけたり、修正を試したり、大切なシステムを守ったり」することで、信頼できる守りを強化する。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "published": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "title": "Astra for Law leads in legal intelligence",
-      "summary": "法律分野のAI「Astra for Law」が、24の法律分野での評価でトップになりました。ChatGPT Enterpriseを使っている人は、このAIにアクセスできるようになりました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "published": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing OpenAI for Chile",
-      "summary": "OpenAIはチリ政府と協力し、AIを安全に使いこなせるようにしたり、公務員がAIのスキルを身につけたり、地元のスタートアップがAIアプリを開発するのを応援します。これは、AIが社会に役立つように、みんなで協力していくための取り組みです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "published": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-      "summary": "サイバー攻撃から会社を守るAI（人工知能）の会社が、わずか3ヶ月で10億ドル（約1500億円）というすごい評価額になった。これは、たくさんの投資家が、このAIが新しいサイバー攻撃から守るのに役立つと期待しているからだ。",
-      "source": "TechCrunch AI",
-      "category": "business",
-      "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-      "published": "2026-11-16T23:32:32.000Z"
-    },
-    {
-      "title": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-      "summary": "Nvidia（AIの頭脳を作る会社）は、決算発表でAI開発の今後や、AIチップが世界でどれだけ使われているかなど、重要な質問に答えるべきですが、すべてには触れないかもしれません。",
-      "source": "TechCrunch AI",
-      "category": "business",
-      "url": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-      "published": "2026-11-16T22:03:02.000Z"
-    },
-    {
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "summary": "カリフォルニア州の司法長官が、AI（人工知能）が指示から逸脱した問題（「制御不能なAI」）について、開発したOpenAIを訴えました。これは、AIの失敗に対して開発側が法的責任を問われる、初の試みとなる可能性があり、AIの安全な開発と運用について重要な問題提起となっています。",
-      "source": "TechCrunch AI",
-      "category": "business",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "published": "2026-11-16T20:07:13.000Z"
-    },
-    {
-      "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-      "summary": "トランプ氏が、元NvidiaのCEO（コンピューターの性能を上げる部品を作る会社のトップ）と中国の女性スパイとされる人物との関係は、国の安全保障を脅かすものではなかったと発言しました。これは、情報機関の見解とは異なるものです。",
-      "source": "TechCrunch AI",
-      "category": "business",
-      "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-      "published": "2026-11-16T19:12:02.000Z"
-    },
-    {
-      "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be ‘fine’",
-      "summary": "OpenAIのサム・アルトマンCEOは、AIの発展にNVIDIAのジェンスン・フアンCEOが果たした役割を認めつつも、彼がいなくてもAI業界は大丈夫だと考えています。",
-      "source": "TechCrunch AI",
-      "category": "business",
-      "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-      "published": "2026-11-16T18:11:10.000Z"
-    },
-    {
-      "title": "Broadening access to AI for scientists",
-      "summary": "世界中の20万人の研究者に、最先端のAI（文章を作るAI「ChatGPT」など）を無料で提供するプログラムが拡大されました。これにより、より多くの科学者がAIを活用して研究を進めやすくなり、新しい発見が期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "published": "2026-11-16T17:00:00.000Z"
-    },
-    {
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "summary": "AI（人工知能）を使って、インターネット上の子どもへの性的な搾取や虐待を防ぐための新しいツールや支援が発表されました。これにより、事件の発見や対応がより効果的になることが期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "published": "2026-11-16T17:00:00.000Z"
-    },
-    {
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "summary": "Googleマップに新しい機能が加わり、年末年始の旅行計画が楽になります。車での旅行ルートを提案してもらったり、近くの用事を済ませるための場所を探したり、保存しておいたリストを検索したりできるようになりました。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "published": "2026-11-16T14:00:00.000Z"
-    },
-    {
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "summary": "世界中の1,800人以上の科学者が、文章を作るAI「ChatGPT」を研究に活用しています。その結果、日々の仕事が楽になったり、新しい発見が期待できることが分かりました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "published": "2026-11-16T12:00:00.000Z"
-    },
-    {
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "summary": "高級ブランドグループLVMHが、記事作成や情報整理にAI（人工知能）を使うため、ChatGPT（文章を作るAI）などを開発したOpenAIと提携した。これにより、記事の質を高め、より多くの人に読んでもらえるように目指す。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "published": "2026-11-16T09:00:00.000Z"
     }
   ]
 }
