@@ -1,13 +1,61 @@
 {
-  "updatedAt": "2026-12-01T10:26:11.821Z",
+  "updatedAt": "2026-12-02T17:15:31.952Z",
   "count": 100,
   "items": [
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "MolmoWeb 2は、AIがインターネットを自分で見て、目的を達成できるようにする新しい技術です。まるでAIに「このページを見て、この情報を探してきて」と指示するようなもので、以前よりも賢く、色々なことを自分で判断できるようになりました。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-02T15:59:23.000Z"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "英語以外の言葉でAIの賢さを測る新しい方法が登場しました。これにより、これまで英語でしか評価できなかったAIの能力を、日本語など様々な言語で正しく理解できるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "2026-12-02T15:06:47.000Z"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "ChatGPT Plusで、世界中の人が「dots」という新しい機能を使えるようになりました。これは、毎日の仕事や家事を手伝ってくれる「かしこいアシスタント」のようなものです。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "AIを作る会社（OpenAI）とAmazonのクラウドサービス（AWS）が、もっと協力することになりました。これにより、企業はAIを使って、サイバー攻撃から自分たちのコンピューターを守る力を強くしたり、AIを実際に仕事で使いやすくしたりできるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00.000Z"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "AIの性能を細かく調整して、特定の作業に最適化する新しい方法が見つかりました。これにより、AIがより賢く、目的に合った動きをできるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-01T15:50:26.000Z"
+    },
     {
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "summary": "AIが、まるで人間のように経験を積み、関係を築き、物語を作り出す仮想社会の実現を目指す研究です。このAIは、出来事や人々の行動が時間とともにどう影響し合うかを理解し、視聴者が介入できる、変化し続ける物語を生み出します。",
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2611.35062",
+      "published": "2026-12-01T05:00:00.000Z"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "summary": "昔作られた、コンピューターの「GPU（ゲームなどで画面をきれいにする部品）」を使う計画を立てるAIが、最新の技術で復活し、さらに賢くなりました。これにより、以前より多くの問題を速く解けるようになり、AIの性能が大きく向上したことが重要です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.35069",
       "published": "2026-12-01T05:00:00.000Z"
     },
     {
@@ -97,6 +145,14 @@
       "category": "product",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "published": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "summary": "AIが進化しても、人々が未来をコントロールできるように、OpenAIはAIの安全な使い方に関する共通のルール作りを提案します。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "2026-11-30T00:00:00.000Z"
     },
     {
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -745,62 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2611.21694",
       "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "Layerwise Learning-Rate Scaling in Vision Networks: Effective-Rate Identification, Power-Mean Aggregation, and Budget Dependence",
-      "summary": "AIが絵を認識する仕組み（画像認識AI）で、学習させる時の「進め方」のコツを見つけました。これにより、AIの性能が上がり、より正確に絵を認識できるようになる可能性があります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21696",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "FACE: Flow-Guided Angular Channel Estimation Framework for mmWave MIMO Systems",
-      "summary": "新しいAI技術「FACE」は、電波（ミリ波）を使った高速通信で、送受信される電波の状態を正確に知る（チャネル推定）ことを助けます。これは、電波の進む方向をAIが学習することで、少ない情報からでも正確な状態を把握できるため、通信速度の向上や効率化につながります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21698",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "summary": "AIの性能をさらに高めるため、より多くの情報を一度に処理できる大規模なAI（1800億個もの「パラメータ」を持つ）が開発されました。これは、従来のAIよりも高度な計算を、より少ないメモリ（32GBのRAM）で可能にし、AIの活用範囲を広げる新しい技術です。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "published": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "summary": "AIが40以上の言語で「音」を「文字」に自動で変換する技術が発表されました。この技術は、これまで難しかった多くの言語での音声認識（声を聞いて文字にする）を、より速く、そして誰でも使いやすくすることを目指しています。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "published": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "summary": "文章を作るAI「GPT-6.2 Astra」と「Sol」が登場。仕事で役立つ文章作成やプログラミング、パソコン操作の性能が向上し、ChatGPTなどをより安く使えるようになったのが新しい点です。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "published": "2026-11-17T17:45:00.000Z"
-    },
-    {
-      "title": "Put Gemini to work for you",
-      "summary": "GoogleのAI「Gemini」が、6カ国で無料で使えるようになったよ。アメリカでは、あなたの代わりに仕事をしてくれる新機能が追加されて、Googleのサービスともっと連携できるようになって便利になったんだ。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "published": "2026-11-17T17:00:00.000Z"
-    },
-    {
-      "title": "Introducing ChatGPT for Sales",
-      "summary": "ChatGPTに「営業アシスタント」機能が追加！これを使えば、お客さんを調べたり、プレゼン資料を作ったり、営業記録を更新したりできて、仕事がずっと効率的になります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "published": "2026-11-17T08:00:00.000Z"
     }
   ]
 }
