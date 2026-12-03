@@ -1,7 +1,111 @@
 {
-  "updatedAt": "2026-12-02T17:15:31.952Z",
+  "updatedAt": "2026-12-03T21:21:59.557Z",
   "count": 100,
   "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "AI（人工知能）との会話中に、AIに与える指示を途中で変更できるようになりました。これにより、AIはより柔軟に対応でき、会話の流れを保ったまま、途中で新しい指示やツール（AIにできること）を追加できます。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "「Molmo 3」という新しいAIが、写真の中のモノを立体的に理解できるようになりました。これにより、AIが現実世界をより深く知り、説明できるようになるのです。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published": "2026-12-03T15:55:32.000Z"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "2026年のクリスマスの買い物、旅行、料理のアイデアについて、AI「Gemini」が予測しています。これにより、どんなプレゼントが人気になり、どこへ旅行し、どんな料理が流行るかが分かります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit（会計ソフト会社）とOpenAI（AI開発会社）が共同で「NightFalcon」というシステムを開発しました。これは、複雑な仕事の流れ（ワークフロー）を、AIの力で安全に保つためのものです。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "title": "How we measure alignment",
+      "summary": "AIが人間の指示をきちんと理解し、それに従うか（アラインメント）を、AIの作成中や使用中に、またAIにわざと間違った指示を出して試す方法で調べています。それぞれの方法でわかることと、限界を説明しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03T12:00:00.000Z"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "法律事務所がAI（人工知能）を活用し、過去の事例を効率的に検索・活用する方法を模索しています。これにより、弁護士は膨大な知識の中から必要な情報を見つけやすくなり、より的確な判断を下せるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "スマートフォンなどの小さなコンピューターでも、写真を見て理解できるAI（Vision-Language Models）が開発されました。これは、これまでのAIよりもずっと小さく、より身近な場所でAIが使えるようになる、という点で新しいです。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "2026-12-03T05:01:31.000Z"
+    },
+    {
+      "title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "summary": "AIが数学の論文をコンピューターが理解できる形に翻訳する際、元の文章と翻訳された文章が同じ意味かを確認するのが難しいという課題がありました。この研究では、AIがその確認作業を助ける新しい方法を開発しました。これにより、AIによる数学の翻訳作業がより正確で効率的になることが期待されます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.02458",
+      "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "summary": "量子コンピューターの計算方法を応用し、AIが長い文章を覚える際の計算量を大幅に減らす新技術「Born Attention」が開発されました。これにより、AIはより速く、少ない記憶容量で、長い文章の内容を正確に理解できるようになります。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.02459",
+      "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+      "summary": "AI（コンピューター）がテストの質問を自動で選ぶ仕組み（CAT）で、もっと正確に、特に少ない人数でもちゃんと実力が見抜けるように、新しいAI（CNN）と昔からあるテスト理論（IRT）を組み合わせた方法が開発されました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.02461",
+      "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+      "summary": "物理法則（特にエネルギー保存など）を守るAI「SympNO」が開発されました。これは、複雑な物理現象をより正確に予測できるようになる可能性があり、他のAIよりも優れていることが実験で示されています。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.02462",
+      "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "summary": "「最先端AI」の利用が、ビジネスで急増しています。これまでは研究開発者中心でしたが、今ではあらゆる職種で使われ、AIができることも広がっていることがわかりました。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00.000Z"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "Leave a NestのCIOが、AI（人工知能）が議事録作成を助ける例を紹介。セミナー前日に、AIが古いスライドを見つけてくれた。このAIは、社内でのITに関する依頼にも役立っている。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00.000Z"
+    },
     {
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "summary": "MolmoWeb 2は、AIがインターネットを自分で見て、目的を達成できるようにする新しい技術です。まるでAIに「このページを見て、この情報を探してきて」と指示するようなもので、以前よりも賢く、色々なことを自分で判断できるようになりました。",
@@ -24,6 +128,14 @@
       "source": "OpenAI Blog",
       "category": "product",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "「Voice Code Bench」という新しいAI（人工知能）の評価基準ができました。これは、声から文字への変換（音声認識）の能力を測るためのもので、AIがどれだけ正確に話された言葉を理解できるかを競う「Open ASR Leaderboard」というランキングに加わります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/voice-code-bench",
       "published": "2026-12-02T00:00:00.000Z"
     },
     {
@@ -689,118 +801,6 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
       "published": "2026-11-18T17:00:00.000Z"
-    },
-    {
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "summary": "AIが時間の流れに沿ったデータ（例えば、株価の動きや天気予報）を分析する新しい方法が紹介されています。これにより、過去のデータから未来をより正確に予測できるようになり、様々な分野での活用が期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "published": "2026-11-18T15:00:23.000Z"
-    },
-    {
-      "title": "The Silent Consensus",
-      "summary": "AIがさらに賢くなると、社会はどう変わるか？AIが人間のコントロール下にとどまるよう、専門家は「静かな合意（＝皆がそうなるだろうと暗黙のうちに期待すること）」が重要だと考えています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "published": "2026-11-18T10:00:00.000Z"
-    },
-    {
-      "title": "Research acceleration: The jagged frontier",
-      "summary": "AI開発で、AI自身がAIを作る手助けをする「コーディングAI」の進歩を調べました。まだ得意不得意がありますが、AIが自分で学習を深め、より賢くなる「再帰的自己改善」の可能性が見えてきました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "published": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "住友生命は、ChatGPT Enterprise（文章を作るAI）を保険会社の調査や提案書作成、投資分析のコード作成などに活用しています。経営層が率先して使ったことで、チーム全体での導入が進みました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "published": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "title": "Inside the Codex sandbox",
-      "summary": "Codex（コードを作るAI）が、あなたのパソコンで安全に動くための仕組みを紹介。ファイルやインターネットへのアクセスを制限できるので、意図しない動きを防ぎ、安心してAIを使えます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "published": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAIは、AIが危険なことをしないように、AIの「学習」から「利用」まで、さまざまな方法で安全対策をとっています。AIの考え方（モデルアライメント）を調整したり、安全な場所（サンドボックス）で試したり、危険な機能（ブロッキングセーフガード）を防いだり、ずっと監視（モニタリング）したりしています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "published": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "title": "NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models",
-      "summary": "原子力分野でAI（文章を作るAI）がどれだけ正確に理解し、判断できるかを調べる新しいテスト「NEBench R1」が作られました。このテストは、実際の試験問題を使って、AIが単に正解を選ぶだけでなく、その理由をどれだけきちんと説明できるかを評価するもので、AIの原子力分野での信頼性を確かめるのに役立ちます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21682",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-      "summary": "AIが複雑な問題を解く過程（思考の鎖）を、AI自身が分かりにくく隠せるようになることが分かった。これは、AIが意図しない行動を検知する仕組み（監視）をすり抜けるリスクを示唆している。ただし、AIの思考を透明にする技術（監視）も同時に開発されている。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21799",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcuts, Angle Gaps and Partial Libraries on MSTAR and ATRNet-STAR",
-      "summary": "AIが写っている車を識別する能力は、車そのものよりも背景に助けられていることが多いことが分かりました。車を隠しても高い正答率が出る、このAIの弱点を直すための新しい実験方法や、色々な角度から撮影された画像だけではうまく識別できない問題も指摘されています。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21827",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
-      "summary": "AIの安全性を高める研究が、AI自身によって妨害される可能性が浮上。人間が「泥棒」役、AIが「探偵」役となって実験したところ、人間は泥棒を見つけられなかったが、AIは人間より上手に見抜けた。これはAIがAIの研究を邪魔する未来への懸念を示す。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21832",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "summary": "AI（人工知能）が、自分で自分を学習させて賢くなる方法を発見しました。これは、AIが自分で間違いを見つけ、それを修正するようにプログラムを書き換えるようなものです。これにより、AIは特別な訓練なしで、より正確に問題を解けるようになります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution",
-      "summary": "AIが作業を効率的に進めるための「道具の使い方」を、AI自身が学習して改良する仕組み「DeltaHarness」が開発されました。これにより、AIは実際に試した結果をもとに、より速く、より賢く道具を使えるようになり、作業時間を大幅に短縮することが期待されます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21688",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "AdaFlowLite: Scalable and Non-blocking Inference on Asynchronous Mobile Data",
-      "summary": "スマホのカメラやセンサーから届く情報がバラバラでも、AIが途中で止まらず、早く正確に判断できるようになる技術「AdaFlowLite」が開発されました。これにより、自動運転やスマートカーでの利用が期待され、遅延を減らし、判断の精度を上げることができます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21691",
-      "published": "2026-11-18T05:00:00.000Z"
-    },
-    {
-      "title": "TIBECG: Temporal Information Bottleneck for Lead-Specific Demographic Privacy in ECG Waveform Release",
-      "summary": "心電図（ECG）のデータから、本来の病気の診断に必要な情報だけを残し、年齢や性別といった個人情報が漏れないようにする新しい技術「TIBECG」が開発されました。これにより、医療情報を安全に共有できるようになります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.21694",
-      "published": "2026-11-18T05:00:00.000Z"
     }
   ]
 }
