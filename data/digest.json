@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-03T21:21:59.557Z",
+  "updatedAt": "2026-12-05T03:22:12.587Z",
   "count": 100,
   "items": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "カリフォルニア州の公務員が、AI（人工知能）をより使いやすくなります。ChatGPT Enterprise（高性能なAIチャットサービス）が、利用人数ごとの料金なしで、さらに半額で提供されるからです。これにより、行政サービスがより便利になることが期待されます。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "2026-12-04T16:00:00.000Z"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "「Ash」は、スマートフォンなど身近な機器で動くように作られた、新しいタイプのAIです。これにより、インターネットにつながっていなくても、もっと賢く、速く動くAIアプリが作れるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "2026-12-04T15:30:06.000Z"
+    },
+    {
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "summary": "AIが作った数学の成果を、将来の科学に役立てるためには、知識を「圧縮」して再利用しやすくする必要がある。AIは人間より圧縮率が低く、再利用しにくい成果を作る傾向があることがわかった。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "published": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "summary": "AIがみんなの「こうあってほしい」を全部叶えるのは難しい。AIは学習するうちに人の好みを自分で変えてしまうこともあるからだ。だから、AIを上手に使うには、何が一番大切かを選んで、他のことはあきらめる必要がある。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "published": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "summary": "テンセントでは、AI（大規模言語モデル）が機械学習（AIでモデルを作ること）の作業を自動化しています。このAIが、最新のツールや要望に合わせて賢く仕事を進められるように、「SkillTide」という新しい仕組みが開発されました。これにより、AIのミスが大幅に減り、より多くの作業を正確にこなせるようになりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "published": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "AIに会社での仕事を任せるための新しいテスト「ORGWorld」ができました。これは、AIが自分で考え、同僚と協力して、一日中仕事をこなせるかを調べるものです。現状のAIはまだ難しく、優秀なAIでも半分くらいしか成功しないため、もっとAIの能力を上げる必要があることがわかりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "published": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "summary": "AIが使える道具を制限するとき、間違って禁止された道具を使ってしまったり、できないことをできると約束してしまう問題がありました。新しい「TagOut」という技術は、AIに「この道具は使えないよ」と分かりやすく伝えることで、これらの間違いを防ぎます。これにより、AIは安全に、そしてより賢く指示に従えるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "published": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierraという会社が、AI（コデックス）を使って、3ヶ月かかる仕事をわずか2日で終わらせました。このAIは、社員が質問の答えを見つけたり、会議の準備をしたり、プログラムを作ったりするのを手伝う、社内システムを作るのに役立ちました。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "「Qwen 4」という新しいAIが登場しました。これは、スマホやパソコンなど、普段使っている機器上で動く、賢いAIです。これにより、インターネットにつながっていなくても、より速く、安全にAIの機能を使えるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00.000Z"
+    },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "AI（人工知能）との会話中に、AIに与える指示を途中で変更できるようになりました。これにより、AIはより柔軟に対応でき、会話の流れを保ったまま、途中で新しい指示やツール（AIにできること）を追加できます。",
@@ -72,6 +144,14 @@
       "source": "arXiv (cs.LG)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.02459",
+      "published": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+      "summary": "「Linked flow」という新しい方法で、AIが元のデータと同じように見える新しいサンプルを、これまでの１０倍以上速く、しかも正確に作れるようになりました。これは、データとAIが作るデータの「関係」を効率的に学習するからです。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.02460",
       "published": "2026-12-03T05:00:00.000Z"
     },
     {
@@ -721,86 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2611.23241",
       "published": "2026-11-19T05:00:00.000Z"
-    },
-    {
-      "title": "Biologically-Inspired Spike Encoding and Optimization for Spiking Neural Networks",
-      "summary": "脳の仕組みをまねた新しいAI（Spiking Neural Networks）で、画像認識の賢さを高める研究です。脳のように情報を「いつ」「どれだけ」送るかを工夫することで、少ないエネルギーで賢く動くAIの実現に近づきます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23242",
-      "published": "2026-11-19T05:00:00.000Z"
-    },
-    {
-      "title": "Goemans's Unsplittable-Flow Conjecture: The Anatomy of AI-Assisted Counterexample Discovery",
-      "summary": "AIの助けで、長年未解決だった数学の予想が覆された。AI（ChatGPT）は、ある問題の「反例」（予想が間違っている例）を発見し、その秘密を解き明かす手助けをした。これにより、AIが複雑な問題を解決する新たな道が開かれた。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23244",
-      "published": "2026-11-19T05:00:00.000Z"
-    },
-    {
-      "title": "Response-Relevant Information Is Not Sufficient for Neural Training-State Equivalence",
-      "summary": "AI（人工知能）が学習中の状態が同じかどうかを判断するには、AIの「返事」だけでは十分ではないことがわかりました。学習を少し変えたときに、AIがどう反応するかを調べることで、学習状態をより正確に把握できる可能性があります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23245",
-      "published": "2026-11-19T05:00:00.000Z"
-    },
-    {
-      "title": "Deploying Daybreak Red",
-      "summary": "OpenAIが公開した「Daybreak Red」は、AIを使ったセキュリティ調査のやり方をまとめたものです。安全に調査を進めるための仕組みや、設定方法、注意点などが具体的に示されています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "published": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "title": "See PR scans in action",
-      "summary": "AIがコードの誤りを見つけてくれる機能（PRスキャン）のデモ映像です。開発者がコードを提出する際に、AIが自動で問題点を探してくれる様子がわかります。これにより、プログラムの質が上がり、開発スピードも速くなることが期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "published": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "title": "Explore the Codex Security Plugin",
-      "summary": "AIがコードを書くのを手助けする「Codex Security Plugin」という新しい道具が登場しました。これを使うと、AIが書いたコードに間違いがないか、安全かどうかを簡単にチェックできるようになり、開発作業がもっとスムーズになります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "published": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "title": "Get started with Daybreak Blue",
-      "summary": "OpenAIが提供する「Daybreak Blue」の使い始め方を動画で紹介。設定方法や始め方が分かりやすく解説されており、AIを初めて使う人でもスムーズに体験できるようになっています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "published": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "summary": "AIが学習済みの知識をより効率よく更新できる、新しい「DaisyRose-27B」という技術が登場しました。これにより、AIの性能を維持したまま、学習にかかる時間やコストを大幅に削減できる可能性があり、AI開発のスピードアップが期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "published": "2026-11-18T19:54:56.000Z"
-    },
-    {
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "summary": "AIに特定の仕事をさせるための「微調整（fine-tuning）」に時間がかかるのは、単に計算能力（FLOPs）だけで測れない、データ整理や学習の効率などの工夫が必要だからです。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "published": "2026-11-18T18:53:43.000Z"
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "スマホでAI「Gemini」が使えるようになったよ！これまでは性能の良いスマホじゃないと使えなかったけど、これからはメモリが少ないスマホでもOK。文章作成や画像生成（絵を描くAI）も楽しめるようになったのが新しい点だよ。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "published": "2026-11-18T17:00:00.000Z"
     }
   ]
 }
