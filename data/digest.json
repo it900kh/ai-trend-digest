@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-05T03:22:12.587Z",
+  "updatedAt": "2026-12-06T02:58:47.648Z",
   "count": 100,
   "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "AIの専門家たちが、インターネットで使われている暗号の一部に弱点が見つかったと発表しました。そこで、新しい暗号技術（量子コンピュータでも破れないもの）を早く広めることを提案しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00.000Z"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "summary": "カリフォルニア州の公務員が、AI（人工知能）をより使いやすくなります。ChatGPT Enterprise（高性能なAIチャットサービス）が、利用人数ごとの料金なしで、さらに半額で提供されるからです。これにより、行政サービスがより便利になることが期待されます。",
@@ -81,6 +89,14 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "published": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Googleが2026年11月に発表したAIの最新情報です。AIがさらに進化し、私たちの生活をより便利にするための新しい技術が紹介されています。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published": "2026-12-03T17:00:00.000Z"
     },
     {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -785,22 +801,6 @@
       "category": "product",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
       "published": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "title": "Neural Network-Based Modeling of Hysteretic Systems: From Prandtl and Preisach Neural Networks to Neuro-Madelung and Neuroplastic Continuous Models",
-      "summary": "AIが、忘れっぽい性質（ヒステリシス）を持つ複雑な現象を理解・表現する技術が進化しています。特定のAIモデル（例：Prandtl、Preisach）から、材料の劣化や変化の速さも考慮できる新しいモデルまで開発され、建物や素材の挙動解析に役立ちます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23240",
-      "published": "2026-11-19T05:00:00.000Z"
-    },
-    {
-      "title": "GridForge: An Open Physics-Informed Digital Twin and Benchmark Suite for UK 11 kV Underground Distribution Cables",
-      "summary": "イギリスの送電網で使われる地下ケーブルの、AIを使った診断・予測システム「GridForge」が開発されました。これは、実際のケーブルの熱や状態を正確に再現する「デジタルツイン」と、その性能を比較するための「ベンチマーク」をセットにしたもので、メンテナンス計画の精度向上に役立ちます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23241",
-      "published": "2026-11-19T05:00:00.000Z"
     }
   ]
 }
