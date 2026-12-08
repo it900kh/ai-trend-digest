@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-07T02:59:51.475Z",
+  "updatedAt": "2026-12-08T07:25:29.590Z",
   "count": 100,
   "items": [
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "GoogleとAIコンテストサイトKaggleが、AI（人工知能）の性能を正しく評価する方法を学ぶ5日間の集中講座を始めました。AIがどれだけ優れているかを見極めるスキルは、AIの発展に不可欠であり、この講座で学べます。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "summary": "AIが作った文章を、もっと色々な目的に合わせて使いやすくする技術が登場しました。これにより、AIの能力を活かせる分野が広がり、より便利になることが期待されます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published": "2026-12-07T00:00:00.000Z"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "summary": "AIの専門家たちが、インターネットで使われている暗号の一部に弱点が見つかったと発表しました。そこで、新しい暗号技術（量子コンピュータでも破れないもの）を早く広めることを提案しています。",
@@ -785,22 +801,6 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "published": "2026-11-19T18:00:00.000Z"
-    },
-    {
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "AI時代を生き抜くには、歴史上の偉人のように「なぜ？」と問い続ける好奇心と、自分の頭で考える力が大切だと語られています。AIにできない人間ならではの創造性や判断力を育むヒントが、この対談で語られています。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "published": "2026-11-19T17:00:00.000Z"
-    },
-    {
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "summary": "ChatGPTが速く動くのは、OpenAIが作った「パフォーマンスファクトリー」という仕組みのおかげです。これは、AI（Codex）が性能の悪いところを見つけて直してくれるので、みんなが快適に使えるようになっています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "published": "2026-11-19T08:00:00.000Z"
     }
   ]
 }
