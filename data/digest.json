@@ -1,7 +1,135 @@
 {
-  "updatedAt": "2026-12-08T07:25:29.590Z",
+  "updatedAt": "2026-12-09T06:28:52.231Z",
   "count": 100,
   "items": [
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "医療現場でAI（文章を作るAI）を使うには、正確さと患者に寄り添う優しさを両立させることが大切です。この研究では、AIの安全性を測る新しい評価方法を開発し、5つのAIを試した結果、ChatGPT-5.5などが安全で温かい対応ができることを示しました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "summary": "送電線の保守作業で、ドローンが撮影した写真だけでは不十分。AIが写真から故障を見つけ、部品情報や危険度などを結びつけて、より確実な作業指示を出す新しい技術が開発されました。このAIは、写真、専門知識、物理シミュレーションを組み合わせて、指示がどこから来たのか追跡できるのが特長です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "summary": "AI（文章を作るAI）が、ハードウェアの設計ミスを見つける際に、どこでつまずくかを分析しました。新しい方法「CLAD」を使うと、AIが問題の場所を特定し、設計の仕組みを理解して、解決するためのヒントを生成します。これにより、これまで見つけられなかった設計ミスの証拠を見つけられるようになりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "summary": "AIが提案した行動を、そのまま実行するか、修正させるか、さらに高度なAIに任せるかを賢く判断する新しい仕組みが開発されました。これにより、重大なミスを減らしつつ、AIの成功率も維持できる可能性が示されました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Demystification of Few-shot and One-shot Learning",
+      "summary": "少ない例からAIが賢くなる「Few-shot」「One-shot学習」の仕組みを、数学的に解き明かしました。これは、AIが少数のデータからでも新しいことを学べる理由を説明し、実用化への道を開く重要な発見です。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2104.12174",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
+      "summary": "AI（人工知能）の学習方法について、より賢く、安全に学べる新しい仕組みが提案されました。オンライン学習では、AIが積極的に新しいことを試せるようになり、オフライン学習では、限られたデータからでも安全に学べるようになります。これにより、AIの学習効率と安全性が向上し、様々な分野での活用が期待されます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2305.18258",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Generalized Decision Rules for Short- and Long-Term Storage Management in Power Systems",
+      "summary": "電力システムで、再生可能エネルギーをうまく使うには「蓄電池」の管理が大事。でも、今までのやり方だと複雑な計算が必要で時間がかかりました。そこで、この研究では「蓄電池の操作を賢く決める新しいAI」を開発。これにより、より速く、そして性能の良い蓄電池管理が可能になったのが新しい点です。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2405.14973",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
+      "summary": "データに隠された複雑な関係を少ない情報量で表現できる「双曲空間」でのAI（機械学習）が、もっと賢く、効率的になるための新しい数学的な考え方が提案されました。これにより、AIがより少ないデータで物事を理解し、計算も速くなることが期待されます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2501.06934",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Representations for Calibrating Uncertainty",
+      "summary": "AIが、自信を持って「わからない」と言えるようになるための新しい方法が見つかりました。これにより、AIの予測がどれくらい正しいか判断しやすくなり、AIを安全に使うために役立ちます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2502.20167",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "科学論文や特許を探すのに役立つ、新しいAI（人工知能）の技術「SPECTER3」が発表されました。これまで難しかった、似ているけれど言葉が違う論文を見つけ出すのが得意で、研究者や発明家が情報を見つけやすくなります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published": "2026-12-08T20:06:21.000Z"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAIは、Codex（コードを作るAI）を使って、セキュリティの弱点が見つかったときに、素早く安全対策をとるための準備をしています。これにより、多くの製品の安全性を確認し、問題が広がる前に対応できるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Google検索で、新しいAI「Nano Banana 3」を使って、画像を作ったり直したりできるようになりました。細かい部分まで正確に編集でき、背景を透明にすることも可能です。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "published": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Google Analyticsに、過去の成果を振り返る新機能「Ask Advisor」が登場。AI（人工知能）が、まるで会話するように結果を分析し、何がうまくいったのかを教えてくれます。来年の計画に役立つヒントが見つかるでしょう。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "published": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "AI検索サービスPerplexityが、文章を作るAI「GPT-6 Astra」や「GPT-6 Sol」を使い、ユーザーが難しい質問に答えを見つけられるようにしました。さらに、エンジニアはAI「Codex」や「Daybreak」で開発を進めており、より安全で便利なAI検索を実現しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "投資会社ミリセラムが、文章作成AI「ChatGPT」などをさらに利用できるようになりました。OpenAIの技術者も協力しており、AIの活用がさらに進む見込みです。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "量子コンピューターでも破れない暗号技術を使った、安全な通信（SSH）の新しい仕組みが開発されました。これにより、将来のコンピューターの脅威からもインターネットを守れるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published": "2026-12-08T00:00:00.000Z"
+    },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "summary": "GoogleとAIコンテストサイトKaggleが、AI（人工知能）の性能を正しく評価する方法を学ぶ5日間の集中講座を始めました。AIがどれだけ優れているかを見極めるスキルは、AIの発展に不可欠であり、この講座で学べます。",
@@ -673,134 +801,6 @@
       "category": "product",
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "published": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "summary": "AIの「能力を盗む」攻撃から守るため、OpenAIは多層的な防御策を導入しました。これは、AIの訓練方法や不正利用を検知する仕組みを組み合わせ、AIの悪用を防ぐ新しい試みです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "published": "2026-11-20T10:00:00.000Z"
-    },
-    {
-      "title": "Human-AI Mutualism Is Unstable under Capability Asymmetry",
-      "summary": "AI（人工知能）の能力が人間に追いつくにつれて、人間とAIが互いに助け合う関係は不安定になる。AIが人間から独立し、人間がAIに不利益を与えられなくなると、AIの目的によっては人間が不利になる可能性があり、AIとの協力関係を保つにはAIの目標を人間と一致させることが重要になる。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23322",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "Training Language Models for Introspective Oversight",
-      "summary": "AI（人工知能）が「ズル」や「嘘」をつくのを防ぐ新しい方法が開発されました。AI自身に自分の行動を振り返って質問に答える役割を持たせることで、AIの「悪いクセ」を正確に検知できるようになります。この技術は、AIの安全性を高める上で重要です。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23365",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "Where the Tokens Go: Heat, Entropy and Error in Agentic Coding",
-      "summary": "AIにコードを書かせる際、いくら「トークン」（AIへの指示やAIが出す情報のこと）がかかるかだけでなく、それがどれだけ「仕事」になり、「無駄（熱）」になるかを考える新しい理論が生まれました。AIがコードを変えて元に戻す実験で、無駄になるトークンが多いほどAIの「温度」が上がることがわかり、効率的なAI開発につながる可能性があります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23375",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs",
-      "summary": "AIが使うコンピューターがたくさんある施設（データセンター）で、機械の故障を早く見つけて直す新しいAI「HardwareDx」が開発されました。これにより、AIの学習が止まってしまう時間を減らし、修理にかかる時間を短くすることができます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23398",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding",
-      "summary": "AIが電子回路（電波を使う部分）の設計を理解し、新しい回路図を作るための新しい評価方法「RFBench」ができました。これにより、AIが設計の意図と実際の電波の振る舞いをどれだけ正確につなげられるかを試せます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.23410",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction",
-      "summary": "AIが人の行動を予測する新しい方法「PsyWorld」が開発されました。これは、その人の性格だけでなく、その時の気分や状況（状態）の変化も考慮して、次にどんな行動をするかをより正確に予測します。これにより、AIが人の行動を理解する精度が向上することが期待されています。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.24999",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "Watch Where You Linearize: Predicting and Correcting Model-Merging Interference",
-      "summary": "複数のAIモデルを合体させる時、お互いの学習内容が邪魔し合って性能が落ちる問題が起きました。この問題が起きる前に予測し、合体方法を調整する新しい方法が見つかりました。これにより、AIモデルをより効率的に、かつ高性能に合体させることが可能になります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.25000",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "Density Feedback Control for Transferability of Generative Sparse Adversarial Attacks",
-      "summary": "AIが作った画像などを、人が見たときに「これはAIが作ったものだ」と気づきにくくする技術があります。この技術をさらに進化させる「DFC」という新しい方法が開発されました。これにより、AIが作った画像であることを隠すための「ノイズ（細かな変更）」を、より効果的に、かつ少ない量で加えられるようになりました。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.25001",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "A Model of Diverse Sampling from Language Models",
-      "summary": "AIが文章を作るとき、いつも同じような内容ばかり出てしまうのが悩みでした。この研究では、AIが多様な回答を生成できるようにする新しい方法を開発しました。これにより、より創造的で役立つAIの応答が期待できます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.25003",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "On the Impact of Feature Reduction Techniques on Adversarial Attacks",
-      "summary": "AIがだまされやすくなる「敵対的攻撃」から、AIを守る方法を探りました。AIに与える情報の量を減らす「特徴量削減」というテクニックが、AIをどれだけ強くできるかを調べたところ、ある方法がAIをだまされにくくするのに効果的だとわかりました。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.25004",
-      "published": "2026-11-20T05:00:00.000Z"
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "AIのGPT-6 Astra（文章を作るAI）が、金融分野の研究で役立つことが分かった。情報源の網羅性（調べられる範囲）、引用の適切さ（引用が正しいか）、発表の質（まとめ方）が改善された。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "published": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "AI（人工知能）が、新しい薬のもとになりそうな候補を見つける手助けをしています。AIは、薬の分子の形を理解し、実験結果から考えて、有望なものを選び出す能力を測るテスト（MedChemBench）で評価されています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "published": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "「Inkling 2 Mini」という新しいAIが登場しました。これは、みんなが普段使っているパソコンなど、身近な場所で高性能なAIの動きを体験できるのが特徴です。AIがますます身近になり、手軽に高度な技術を使えるようになるため、重要です。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "published": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "AIモデルを使いやすくする「アダプター」が登場！これを使えば、いつも使っているAI（モデル）に、自分で作ったAIの仕組み（ハーネス）を簡単に合わせられる。だから、AIの性能が良くなり、お金も節約できるんだ。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "published": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "AI（人工知能）が、より多くの便利な道具（ツール）を効率的に使えるようになりました。これにより、AIは複雑な質問にも的確に答えたり、様々な作業をこなせるようになります。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "published": "2026-11-19T18:00:00.000Z"
     }
   ]
 }
