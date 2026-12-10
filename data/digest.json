@@ -1,13 +1,117 @@
 {
-  "updatedAt": "2026-12-09T06:28:52.231Z",
+  "updatedAt": "2026-12-10T10:11:31.569Z",
   "count": 100,
   "items": [
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "電話の音声でも、高性能なコンピューター（GPU）でも、たくさんの言語の話し言葉を、より正確に聞き取れるAI（QVAC TranscribePsy2）が開発されました。これにより、世界中の言葉のやり取りを理解するのが、もっと簡単になりそうです。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published": "2026-12-10T09:18:08.000Z"
+    },
+    {
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+      "summary": "AIが、パートナーからの暴力（DV）を予測できるようになりました。アンケートのデータ（年齢、収入、行動など）から、DVのリスクがある人を見つけるための新しい方法です。これにより、DV被害者を減らすための支援や対策を、より効果的に行えるようになることが期待されます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.13757",
+      "published": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+      "summary": "氷河の雪や氷の量が減るのを予測する新しいAI「PIKA」が開発されました。これまでのAIより少ない情報で、5年後までの氷河の状況を高い精度で予測でき、水資源の計画に役立ちます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.13758",
+      "published": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+      "summary": "配達アプリの到着予想時間（ETA）をより正確にする新技術が登場。配達状況が刻々と変わる中で、AIが確率的に到着時間を予測し、さらに「どれくらい確からしいか」も示す。これにより、利用者はより信頼できる到着時間を知ることができ、配達サービスの質が向上する。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.13759",
+      "published": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
+      "summary": "未来を予測するAIが、過去と違う動きをする「分布シフト」に対応できるようになりました。この新しい技術「SHAPE」は、AIが予測の「ぶれ」を減らし、より正確な未来予測ができるようにします。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.13760",
+      "published": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
+      "summary": "AIが間違ったラベル（教えられた内容）を覚えてしまうのを防ぐ新しい方法「ダーウィン的学習」が開発されました。これは、学習の履歴を見て、どのデータが正しいかをAI自身が判断し、正しくないデータの影響を減らすことで、より賢く学習できるようにします。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.13761",
+      "published": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "GoogleのAI（人工知能）が、プログラミングの仕事でより強力になりました。Googleの最新AI「Gemini 4」が、プログラマーが使いやすい様々なツールと連携し、より高度なプログラミング作業をサポートします。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09T22:30:00.000Z"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "小さいAI（LLM）を使えば、わずか24時間で新しいアプリが作れることがわかりました。高性能なパソコン（ThinkStation PGX）を使えば、誰でもAI開発を始められるチャンスが広がります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "2026-12-09T19:14:53.000Z"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "OpenAIが、AI（人工知能）が危険な内容を生成しないよう、より早く警告を出したり、一時的にアカウントを停止したりする仕組みを導入しました。これは、AIが悪用されて争いや危害につながるのを防ぐために重要です。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "AI（人工知能）が、指示されるのを待つだけでなく、自ら考えて行動する「エージェント」として進化しています。これらのAIは、周りの状況を理解し、自分で判断して、その結果を報告してくれるので、まるで自分で考え動くアシスタントのようです。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published": "2026-12-09T17:04:49.000Z"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "マツダとOpenAIがAI（人工知能）を使って車のデザインを新しく考えています。AIが車の部品がどれだけ安全か、空気をどれだけスムーズに流せるかなどをシミュレーションで試してくれるので、もっと良い車を作るための研究が進むことが期待されます。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "summary": "ChatGPTのようなAIが、質問に答えるためにどれくらいの水や電気を使うのか、新しい研究でわかりました。これは、AIが社会にもたらす影響を考える上で大切な情報です。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "2026-12-09T09:00:00.000Z"
+    },
     {
       "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
       "summary": "医療現場でAI（文章を作るAI）を使うには、正確さと患者に寄り添う優しさを両立させることが大切です。この研究では、AIの安全性を測る新しい評価方法を開発し、5つのAIを試した結果、ChatGPT-5.5などが安全で温かい対応ができることを示しました。",
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.11759",
+      "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "AI（文章を作るAI）に、電子回路の設計を任せるとどうなるか調べた実験。AIは回路を改善しようとしたものの、期待通りの結果は得られず、回路の遅延を完全に解消することはできませんでした。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.11765",
       "published": "2026-12-09T05:00:00.000Z"
     },
     {
@@ -73,6 +177,14 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2502.20167",
       "published": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "AIが質問に答えるとき、過去の経験（記憶）をどれだけうまく思い出せるかが鍵。この新しい評価方法「recall-eval」は、AIの記憶力がどれだけ質問の答えを見つけるのに役立つかを測るため、AIの賢さをより正確に評価できるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "published": "2026-12-09T00:00:00.000Z"
     },
     {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -689,118 +801,6 @@
       "category": "product",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "published": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "summary": "小さなアヒル型ロボットが、コンピューター上で仮想体験を積んで、現実世界でも障害物をうまく避けられるようになった、というお話です。これは、AIの学習方法をより効率的にするための新しい技術で、将来、ロボットがもっと賢く動けるようになるかもしれません。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "published": "2026-11-24T16:34:13.000Z"
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "GoogleのAI「Gemini」が、バスケットボールチーム「ウォリアーズ」などの事業を支え、ファン体験を向上させています。これにより、試合の運営やチケット販売などがよりスムーズになり、ファンはもっと楽しめるようになります。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "published": "2026-11-24T16:00:00.000Z"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "AI（人工知能）が、病気の治療薬などに使われる「タンパク質」の設計に成功しました。GPT-6というAIは、タンパク質の設計図（配列）と形（構造）を自分で考え出し、実際に体内で働くかどうかも試せるようです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24T13:00:00.000Z"
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "summary": "宇宙望遠鏡のデータから、AI（コンピュータープログラム）の助けを借りて、地球ではない星（系外惑星）を見つける新しい方法が見つかりました。これにより、これまで見つけられなかった星が見つかるかもしれません。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "2026-11-24T11:00:00.000Z"
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "AIアシスタント「dot Aria」が、ウェブサイトの調査や提案書作成を助け、メッセージの確認や問題解決も自動で行ってくれる。これにより、研究者はより多くの時間を成長のための活動に使えるようになる。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "レストランの注文を効率化するAI（人工知能）が、1万5千ものコード（プログラム）の管理を助け、開発スピードを速めている。これにより、AIがより複雑な作業もこなし、新しいサービス開発につながることが期待される。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "published": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "営業チームが、文章を作るAI（ChatGPT）やコードを作るAI（Codex）のおかげで、より効率的に仕事を進められるようになりました。AIがデータから良いアイデアをたくさん考えてくれるので、新しい販売戦略が立てやすくなるのです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "published": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAIとCiscoが、Linuxのシステムを安全に保つための新しい仕組み「Shirudo」を発表しました。これにより、プログラムの修正（パッチ）を適用する最中に、システムが乗っ取られたり、不正な操作をされたりするのを防ぎます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "published": "2026-11-23T21:20:00.000Z"
-    },
-    {
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "ロボットが物をつかむとき、その「どこ」を掴むかを正確に知るのが難しいという課題を、RoboTrackという技術が解決します。この技術は、ロボットが掴みたいものを画像から見つけ出し、さらにその「掴むべき点」をリアルタイムに追跡することで、より上手に物をつかめるようにします。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "published": "2026-11-23T17:20:37.000Z"
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Google検索が、あなたのGoogleウォレットやドライブ、Geminiアプリと連携して、あなただけの特別な情報を提供してくれるようになります。これにより、より自分に合った、役立つ検索結果が得られるようになります。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "published": "2026-11-23T17:00:00.000Z"
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "summary": "企業の法務部がAI（人工知能）を活用して、社内の状況を理解し、業務を効率化する方法が紹介されています。これにより、外部の弁護士との連携もスムーズになり、より良い成果が期待できます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23T08:00:00.000Z"
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "AI（人工知能）を使って、会社の問い合わせ対応を劇的に速くするサービスが登場しました。わずか30日で、50%もの対応を自動化できるのがすごい点です。これにより、人手不足の解消や、より丁寧な対応へのシフトが期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published": "2026-11-23T08:00:00.000Z"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "AIが自分で考えて行動する「エージェント」の性能を、より正確に、そして公平に評価する方法が提案されています。これにより、AIの進化がより確かなものになり、私たちの生活をより良くするAIの開発に役立ちます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "published": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "summary": "AIがどれだけ賢くなったかを示す「Perplexity（パープレキシティ）」という考え方を紹介。これは、AIがどれだけ「次に何が来るか」を正確に予測できるかで賢さを測るもので、AI開発者が共通の物差しでAIの成長を評価するのに役立ちます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "2026-11-22T00:00:00.000Z"
     }
   ]
 }
