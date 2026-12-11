@@ -1,7 +1,111 @@
 {
-  "updatedAt": "2026-12-10T10:11:31.569Z",
+  "updatedAt": "2026-12-11T11:25:21.403Z",
   "count": 100,
   "items": [
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "summary": "AIが履歴書を選ぶとき、性別や人種による偏りがないかを調べる研究で、やり方次第で結果が大きく変わることがわかりました。研究の進め方を変えるだけで、AIが公平かどうかの結論が8割近くも変わってしまうことも。これは、AIの評価方法がまだ確立されていないことを示しています。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "published": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "summary": "「ChEBI2Logic」という新しいAI技術は、化学物質の分類を自動化します。自然な言葉で書かれた化学物質の説明を、AI（文章を作るAI）が理解できる論理的なルールに変換し、新しい物質を効率的に分類できるようになります。これにより、これまで手作業で時間がかかっていた分類作業が大幅にスピードアップし、より正確な分類が可能になります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "published": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "summary": "複数の目標がある場合に、AIが最適な答えを見つける新しい方法が提案されました。これまで全ての答えを出すのに時間がかかりましたが、これからはユーザーの好みに合った答えを素早く見つけられます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "published": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "summary": "AI（人工知能）が情報をうまく扱えない問題を解決するため、AIの「設計段階」から改良する新しい方法が提案されました。これにより、AIはより少ない情報量で、より多くの情報を正確に理解できるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "published": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "Amazon S3に保存された大量のデータを、AIモデルを開発・公開するHugging Faceへ、途切れることなく高速にコピーできるようになりました。これにより、AI開発者はより多くのデータを使って、より高性能なAIモデルを効率的に作れるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "AIが作った「Nemotron」という新しいAIモデルの設計図（モデルの仕組み）が、みんなに公開されました。これにより、誰でもAIの詳しい作り方を知ったり、改良したりできるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published": "2026-12-10T19:15:09.000Z"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "summary": "Googleは、AIが作った画像かどうかの判別ツール「SynthID Detector」をアップデートしました。これにより、AI生成コンテンツであることを示す「C2PA（Content Authenticity Initiative）」の情報をチェックできるようになり、AIが作ったかどうかをより正確に判断できるようになりました。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Googleの「Playground」という、プログラミングなしでブラウザ上でゲームを作って共有できるサービスが、世界30カ国以上、40言語以上で使えるようになりました。これにより、もっと多くの人が気軽にゲーム作りを楽しめるようになります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google検索で、声で話しかけた時に、画面に絵や写真などで答えが表示されるようになりました。これにより、会話の内容をより分かりやすく、スムーズに理解できるようになります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Google CloudでAI（人工知能）を効率的に学習させるための、新しい高性能な計算機（TPU）が紹介されています。これにより、より賢く、より多くのことを学習できるAIの開発が期待されます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published": "2026-12-10T15:05:52.000Z"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "summary": "サンフランシスコで家が建たず困っているプロジェクトに、AI開発のOpenAIがお金（最大1億ドル）を貸して、家づくりを応援することになった。これにより、たくさんの人が住める家が増えるかもしれない。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "summary": "AIを人権を守る活動に使う人たちのために、OpenAIがアカウントの安全な使い方やデータ管理、困ったときの連絡方法などの役立つ情報を提供します。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "summary": "オーストラリアのユーザー向けに、OpenAI（文章を作るAIなどを作っている会社）が、アカウント管理やサービスをより良くするために、どんな個人情報を使うか説明しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T12:00:00.000Z"
+    },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "電話の音声でも、高性能なコンピューター（GPU）でも、たくさんの言語の話し言葉を、より正確に聞き取れるAI（QVAC TranscribePsy2）が開発されました。これにより、世界中の言葉のやり取りを理解するのが、もっと簡単になりそうです。",
@@ -9,6 +113,14 @@
       "category": "product",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "published": "2026-12-10T09:18:08.000Z"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "AIが、タンパク質などの分子の形を調べる「クライオ電顕」という技術を助けるようになりました。OpenAIが作ったAIが、専門家と同じくらい、またはそれ以上に正確に分子の構造を再現できることがわかり、今後の医療や科学の発展につながると期待されています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
@@ -51,6 +163,14 @@
       "published": "2026-12-10T05:00:00.000Z"
     },
     {
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "AIが15ヶ国語で自然な声で話せるようになりました。これにより、世界中の人々がより使いやすいAIサービスが生まれる可能性があります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "published": "2026-12-10T00:00:00.000Z"
+    },
+    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "summary": "GoogleのAI（人工知能）が、プログラミングの仕事でより強力になりました。Googleの最新AI「Gemini 4」が、プログラマーが使いやすい様々なツールと連携し、より高度なプログラミング作業をサポートします。",
       "source": "Google AI Blog",
@@ -81,6 +201,14 @@
       "category": "product",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "published": "2026-12-09T17:04:49.000Z"
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "南アフリカの政策決定者が、新しい政策案を試せるAIアシスタント「Policy Compass」が開発されています。これにより、効果的な政策作りを支援し、より良い社会の実現を目指します。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published": "2026-12-09T17:00:00.000Z"
     },
     {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -673,134 +801,6 @@
       "category": "product",
       "url": "https://huggingface.co/blog/video-trainium3",
       "published": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "「llama.cpp」という、パソコンでAI（人工知能）を動かしやすくする新しい仕組みが、AMD（エーエムディー）製のパソコンでもっと速く動くようになったか分かる「ベンチマークダッシュボード」が作られました。これにより、AIを自分のパソコンで試したい人が、性能を簡単に比べられるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "published": "2026-11-26T11:37:17.000Z"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "Nemotron 3.5 Parseという新しいAIモデルは、誰でも使えるように公開され、改良しやすくなりました。これにより、AIがより速く、賢く文章を理解できるようになり、新しいAIの開発が期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published": "2026-11-26T05:05:36.000Z"
-    },
-    {
-      "title": "Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition",
-      "summary": "AIたちが協力して動くとき、誰にどんな仕事を任せるかは、実はとても大事な問題だとわかりました。リソースが限られる中で、全員に公平に仕事を分けるのは難しく、すべてをうまく両立させることはできないことが証明されたのです。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.31284",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
-      "summary": "「MOZAIC」は、本物か偽物かだけでなく、顔と声のどちらが偽物かまで判別できる新しいAIのテスト方法です。これにより、AIが映像だけ、声だけ、あるいは両方の偽物を見破る能力を詳しく調べられ、より正確なAI開発につながります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.31301",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Conservative Overlap Fuzzy Rough Sets for Incomplete Data",
-      "summary": "データに抜けがある場合、AIが物事を整理するのが難しくなります。そこで、新しい「COFRS」という方法を開発しました。これは、データが欠けている部分をうまく扱えるように改良されたAIの技術で、より少なく、より分かりやすい情報だけでAIの学習を進められるようにします。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.31329",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs",
-      "summary": "AIがグラフの絵を見て、それを再現するコードを作る技術について、新しい評価方法が提案されました。\nこれまでは「止まっている絵」のグラフばかりでしたが、今回は「操作できるグラフ」（例：マウスを当てると情報が出る）に対応できるかどうかの評価です。\nこの新しい評価方法で、AIはまだ操作できるグラフのコードを作るのが苦手だと分かりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.31345",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
-      "summary": "AIは人の感情を読み取ったり、嘘を見抜いたりする能力が向上しました。しかし、会話で情報を隠したり、ごまかしたりするような、より細かい「情報操作」を見抜くのは難しいです。そこで、この分野のAIの能力を測るための新しいテスト（ベンチマーク）が作られました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.31346",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Attributing Agentic Failure in Reasoning Vision-Language Models with Interactive 2D Environments",
-      "summary": "AIが指示を理解して行動する際、なぜ失敗するのかを原因別に詳しく調べるための新しいゲーム（「MultiNet v2.0-Gridworld」）が作られました。これにより、AIの弱点を見つけて、もっと賢くできるようになるためのヒントが得られます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33162",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Quantum Machine Learning for Signature Forgery Detection",
-      "summary": "量子コンピューターの技術（量子機械学習）を使って、手書きのサインが本物か偽物かを見分ける新しい方法を研究しています。これにより、これまで難しかった偽造サインの検出精度が9割を超え、より安全な書類の確認に役立つ可能性があります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33163",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Code availability is not enough: schemas for documenting and extending data analysis",
-      "summary": "AIが分析結果を出すまでの「考え方」を、AIが理解できる形で整理する新しい方法を提案。これにより、分析の過程が分かりやすくなり、もし考え方を変えたら結果がどう変わるか、といった試行錯誤がしやすくなる。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33167",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning",
-      "summary": "AIの学習方法（連合学習）で、参加したりしなかったりするコンピューターがあると、全員が協力していても、一部の悪意あるコンピューターによって、AIがだまされる危険性が高まることがわかりました。これは、AIの学習が「いつ」「誰が」参加するかで変わる、新しい問題です。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33168",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Geophysics-informed invertible operator network for Bayesian geophysical inversion",
-      "summary": "地震などの地下の調査で、得られる情報が少なくノイズもあると、正確な地下の様子を知るのが難しくなります。そこで、AI（情報処理技術）を使って、より速く、正確に地下の様子を調べる新しい方法が開発されました。これは、地下の調査で必要となる計算を劇的に減らすことができるのが新しい点です。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33178",
-      "published": "2026-11-26T05:00:00.000Z"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "AIがチームで協力して賢くなる「マルチエージェントシステム」の作り方や、どうすればうまく動くか、どう評価するかについて解説しています。これにより、AIがより複雑な問題を解決できるようになるかもしれません。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "published": "2026-11-26T00:00:00.000Z"
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "AIエージェント（自律的に行動できるAI）が、どの程度まで自由に動けるのか、科学者たちはその「線引き」について議論しています。AIが人間のように考え、行動できるようになるにつれて、その能力と制御のバランスをどう取るかが重要になっています。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "published": "2026-11-25T18:52:55.000Z"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "インドの公用語に対応したAIアシスタントが開発されました。これにより、インドの多くの人々がAIをより身近に感じ、利用できるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "published": "2026-11-25T10:22:09.000Z"
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "AIが「ひとつずつ」「より良い答え」を探す方法が紹介されています。これにより、AIがさらに賢くなり、複雑な問題も解けるようになるかもしれません。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "published": "2026-11-25T00:00:00.000Z"
     }
   ]
 }
