@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-11T11:25:21.403Z",
+  "updatedAt": "2026-12-12T11:43:22.276Z",
   "count": 100,
   "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAIが、難しい仕事もこなせる新しいAI「GPT-6.3 Astra」を発表しました。これは、これまでで最も高性能なAIモデルで、私たちの課題解決能力を大きく向上させることが期待されています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00.000Z"
+    },
     {
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "summary": "AIが履歴書を選ぶとき、性別や人種による偏りがないかを調べる研究で、やり方次第で結果が大きく変わることがわかりました。研究の進め方を変えるだけで、AIが公平かどうかの結論が8割近くも変わってしまうことも。これは、AIの評価方法がまだ確立されていないことを示しています。",
@@ -16,6 +24,14 @@
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.15625",
+      "published": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary": "AIが文章だけでなく、画像や音声も「コード」という共通の言葉で理解し、新しく作り出せるようになりました。これにより、文字、絵、音の情報をまとめて扱えるようになり、より幅広い表現が可能になります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.15631",
       "published": "2026-12-11T05:00:00.000Z"
     },
     {
@@ -40,6 +56,22 @@
       "source": "Hugging Face",
       "category": "product",
       "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "MozillaがGPT-6 Cyber（文章を作るAI）を使って、わずか3週間でFirefoxに146個ものバグ（不具合）を見つけました。これは、AIがコード（コンピューターの指示）をチェックするのが得意になり、より安全で快適なブラウザを早く開発できるようになったことを示しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "AIの「群れ」（たくさんのAIがお互いに話しながら協力すること）が、一人で作業するAIよりも得意なこと、苦手なことがあることがわかりました。群れで話し合うことで、AIがお互いの間違いを指摘したり、新しいアイデアを出し合ったりできるようになるため、複雑な問題解決に役立つ可能性があります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
       "published": "2026-12-11T00:00:00.000Z"
     },
     {
@@ -73,6 +105,14 @@
       "category": "research",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "published": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "農家さんを応援するため、アメリカの農会と協力して、農村の新しい会社を支援したり、無料の研修を提供したり、農家さんの声を聞いたりしています。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published": "2026-12-10T16:00:00.000Z"
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -761,46 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2611.33160",
       "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "summary": "AI（人工知能）が複数の答えを作ったとき、一番良いものを選ぶのが難しかった。そこで、新しい方法では、まず必ず守るべきルール（ハードチェック）と、点数化できるルール（ソフトチェック）を組み合わせる。これにより、AIが作った答えの正確さや安全性を、より確実に判断できるようになる。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "summary": "高度な数学をAIに理解させるための新しいテスト「AutoformBench」ができました。これは、AIが単に証明を導くだけでなく、数学的な定義や補助的な知識を自分で作り出し、それを証明につなげる能力を測るものです。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "summary": "AIの設定を細かく調整して性能を上げる「チューニング」で、AI自身に最適な設定を見つけさせる方法を研究しました。新しいAI「Jev」は、設定の候補を提案し、その良さを点数で評価できます。Jevが設定の候補を絞る手助けをすることで、より良い設定を見つけられる可能性が示されました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "summary": "AIが心のケアで使われるとき、危険な内容をより正確に判断するために、新しい方法が考えられました。これは、「何が」「誰に」「いつ」起こるかを分けて考えることで、AIがより適切に対応できるようになります。これにより、AIの安全性が高まり、心のケアがより安心して受けられるようになります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "published": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "AIが文章だけでなく、動画も作れるようになりました。Hugging Faceという会社が開発した「LTX-2.5」という技術を使うと、まるで本物のような、または想像上の動画を生成できます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "published": "2026-11-27T00:00:00.000Z"
     }
   ]
 }
