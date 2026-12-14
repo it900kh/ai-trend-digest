@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-13T09:26:12.131Z",
+  "updatedAt": "2026-12-14T09:51:27.643Z",
   "count": 100,
   "items": [
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "summary": "AI（文章を作るAI）が、過去のデータをもとに、株や仮想通貨などで利益を出すための売買ルール（投資戦略）を自動で作れるようになりました。AIが作ったルールは、人間にも分かりやすく、実際に試した結果も確認できるため、信頼性が高いのが特長です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "published": "2026-12-14T05:00:00.000Z"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "AIが「正解」を出すだけでなく、その根拠を正確に示せるかが重要です。新しい研究では、AIが根拠を正確に引用できるかを３つの層（根拠の有無、答えの正しさ、根拠の信頼性）に分けて評価する方法を提案しました。これにより、AIが信頼できる情報源を示せるかがより正確にわかるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "published": "2026-12-14T05:00:00.000Z"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "AIが物理現象を理解するには、ノイズ（電気的な影響）を取り除く必要があります。この研究では、新しい計算方法でノイズを自動的に消し、物質の性質を正確に調べられるようにしました。これにより、電気自動車のバッテリーなどの性能をより深く理解できると期待されます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "published": "2026-12-14T05:00:00.000Z"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "summary": "AIが統計の結論に「保証書」を付ける新しい方法が提案されました。AIが科学者の設定した仮説が正しいかどうかを調べる際に、その結論が正しいことを数学的に証明できるのです。これにより、AIの分析結果がより信頼できるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "published": "2026-12-14T05:00:00.000Z"
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "OpenAIが、難しい仕事もこなせる新しいAI「GPT-6.3 Astra」を発表しました。これは、これまでで最も高性能なAIモデルで、私たちの課題解決能力を大きく向上させることが期待されています。",
@@ -769,38 +801,6 @@
       "category": "product",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "published": "2026-11-30T11:16:32.000Z"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "AIが、お店のウェブサイトを訪れたお客さん一人ひとりに合わせて、まるで人間のように自動で接客してくれるようになりました。これにより、企業は、お客さんがどんな情報を見ているか、どんなことに興味があるかを感じ取り、最適な情報を提供できるようになります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "2026-11-30T08:00:00.000Z"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "summary": "AIが進化しても、人々が未来をコントロールできるように、OpenAIはAIの安全な使い方に関する共通のルール作りを提案します。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "小さな会社がお客さんを助けながら新しいサービスも開発できるよう、AIがやるべきことや確認を整理してくれる「サイバーコーチ」が作られました。これにより、チームは効率的に仕事を進められます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "summary": "AIが「状況を理解」して賢く動くためには、たくさんの情報（文脈）をうまく扱えるようにすることが大切だという新しい考え方です。これにより、AIが間違った判断をするのを減らし、より正確で安全なシステムを作るための研究が進みます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "published": "2026-11-27T05:00:00.000Z"
     }
   ]
 }
