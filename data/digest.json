@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-15T15:56:43.475Z",
+  "updatedAt": "2026-12-16T09:43:19.243Z",
   "count": 100,
   "items": [
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "NVIDIAが開発したKumo-Labsは、表形式のデータ（表計算ソフトのようなデータ）をLLM（文章を作るAI）で扱えるようにする画期的な技術です。これにより、AIが複雑な表の情報を理解し、そこから予測や分析を行う能力が格段に向上します。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published": "2026-12-15T18:00:53.000Z"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Googleが開発したAIエージェント「Google Flow」は、指示（ブリーフ）から短編動画までを一つで作れる画期的なツールです。このAIは、クリエイティブな作業を助け、アイデアを素早く形にするのに役立ちます。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "The judgement bubble",
+      "summary": "AIがどんなに賢くなっても、そのアドバイスを使うかどうかは自分で決めるのが大切だ。AIの提案を鵜呑みにせず、自分の考えを加えながら最終的な判断を下す、人間ならではの「判断」の余地が残されるからだ。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "AIがコンピューターの弱点を見つける新しい方法「ダイナミック・ウィアード・マシン・プログラミング」を開発。これにより、これまで見逃されていたかもしれない、より見つけやすいコンピューターの「穴」が明らかになり、セキュリティ対策に役立つ可能性がある。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "AI「Gemini 4」と「Google Antigravity」という新しい技術が、量子物理学やタンパク質の研究、科学的なシミュレーションで、科学者たちの発見を速める手助けをしています。これにより、これまで難しかった研究がより早く進むことが期待されます。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published": "2026-12-15T17:30:00.000Z"
+    },
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "summary": "AIが、シミュレーションで覚えた動きを、小さなコンピューター（Jetson）を使って本物のロボットアームに指示できるようになりました。これにより、コストを抑えながらAIロボットの開発が進めやすくなり、実際の作業への応用が期待されます。",
@@ -33,6 +73,14 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "published": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "インドのECサイトMeeshoは、AI（文章を作るAI）を使って、プログラムの変更点（プルリクエスト）のチェックを自動化しました。これにより、安全な変更はAIが自動で承認し、リスクの高いものは人間に任せることで、開発スピードが上がります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "2026-12-15T08:00:00.000Z"
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -91,6 +139,14 @@
       "published": "2026-12-15T00:00:00.000Z"
     },
     {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "ブラウザ上でAIが画像や動画、音楽を作れる「Diffusers.js」という技術が登場。自分のパソコンで手軽に、しかもプライバシーを守りながら、クリエイティブな作品を生み出せるようになるのが新しい点です。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summary": "サンタさんを追いかける「NORAD Tracks Santa」に、AI（人工知能）を使った新しい楽しみが加わりました。AIでエルフの服を作ったり、オリジナルのオモチャをデザインしたり、クリスマスの物語をアレンジしたりして、クリスマス気分を盛り上げます。",
       "source": "OpenAI Blog",
@@ -99,12 +155,28 @@
       "published": "2026-12-14T20:00:00.000Z"
     },
     {
+      "title": "Meet Skydive",
+      "summary": "ChatGPTがあなたのMacをリアルタイムで見たり操作したりできるようになります。話しかけるか文字で指示するだけで、Macでの作業をAIに手伝ってもらえるのです。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14T18:00:00.000Z"
+    },
+    {
       "title": "Is insurance the answer?",
       "summary": "AIが暴走するリスクに保険をかける話。AI開発中の「危ないAI」を専門家が評価し、そのリスクに応じて保険料が決まる仕組みが提案されている。これにより、AI開発の安全性を高めることが期待されている。",
       "source": "OpenAI Blog",
       "category": "product",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "published": "2026-12-14T18:00:00.000Z"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "AIが賢くなりすぎても、私たちがAIをコントロールできるよう、OpenAIはAIが自分で自分をどんどん賢くしていく（再帰的自己改善）のをやめると発表しました。これは、AIが人間に役立ち続けるためにとても大切です。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00.000Z"
     },
     {
       "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
@@ -729,78 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2612.02459",
       "published": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "title": "Linked flows - accelerating flow matching using instantaneous transformations",
-      "summary": "「Linked flow」という新しい方法で、AIが元のデータと同じように見える新しいサンプルを、これまでの１０倍以上速く、しかも正確に作れるようになりました。これは、データとAIが作るデータの「関係」を効率的に学習するからです。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.02460",
-      "published": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
-      "summary": "AI（コンピューター）がテストの質問を自動で選ぶ仕組み（CAT）で、もっと正確に、特に少ない人数でもちゃんと実力が見抜けるように、新しいAI（CNN）と昔からあるテスト理論（IRT）を組み合わせた方法が開発されました。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.02461",
-      "published": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
-      "summary": "物理法則（特にエネルギー保存など）を守るAI「SympNO」が開発されました。これは、複雑な物理現象をより正確に予測できるようになる可能性があり、他のAIよりも優れていることが実験で示されています。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.02462",
-      "published": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "summary": "「最先端AI」の利用が、ビジネスで急増しています。これまでは研究開発者中心でしたが、今ではあらゆる職種で使われ、AIができることも広がっていることがわかりました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "Leave a NestのCIOが、AI（人工知能）が議事録作成を助ける例を紹介。セミナー前日に、AIが古いスライドを見つけてくれた。このAIは、社内でのITに関する依頼にも役立っている。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "MolmoWeb 2は、AIがインターネットを自分で見て、目的を達成できるようにする新しい技術です。まるでAIに「このページを見て、この情報を探してきて」と指示するようなもので、以前よりも賢く、色々なことを自分で判断できるようになりました。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "published": "2026-12-02T15:59:23.000Z"
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "英語以外の言葉でAIの賢さを測る新しい方法が登場しました。これにより、これまで英語でしか評価できなかったAIの能力を、日本語など様々な言語で正しく理解できるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "published": "2026-12-02T15:06:47.000Z"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "ChatGPT Plusで、世界中の人が「dots」という新しい機能を使えるようになりました。これは、毎日の仕事や家事を手伝ってくれる「かしこいアシスタント」のようなものです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "summary": "「Voice Code Bench」という新しいAI（人工知能）の評価基準ができました。これは、声から文字への変換（音声認識）の能力を測るためのもので、AIがどれだけ正確に話された言葉を理解できるかを競う「Open ASR Leaderboard」というランキングに加わります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "published": "2026-12-02T00:00:00.000Z"
     }
   ]
 }
