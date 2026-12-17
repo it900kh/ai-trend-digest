@@ -1,7 +1,119 @@
 {
-  "updatedAt": "2026-12-16T09:43:19.243Z",
+  "updatedAt": "2026-12-17T02:04:08.296Z",
   "count": 100,
   "items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "サイバー攻撃から守るための最先端AI「Gemini Titanium」が登場。このAIは、これまでで最も高性能で、インターネット上の危険から私たちを守るための強力な盾となります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16T16:00:00.000Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "summary": "AIの専門家たちが、AIの最新情報や開発の裏側を分かりやすく解説する記事シリーズが始まりました。AIの未来や、私たちがAIとどう関わっていくかについて、最新の知識を学べる貴重な機会となるでしょう。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published": "2026-12-16T12:20:44.000Z"
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "AI（文章を作るAI）を使ったものづくりで、設計ミスを防ぎ、後から確認しやすくする新しい方法が提案されました。設計情報に「いつ、なぜ、どうやって決まったか」という証拠をつけ、変更があれば関連する計算や設計図も自動で無効にする仕組みです。これにより、AIによる設計の信頼性が高まります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "AIが過去の経験から、より賢く、失敗しないように「コツ」を学べる方法が開発されました。これは、AIがうまくできたことと失敗したことを分析し、次にどうすれば良いかの指示を自動で修正してくれる技術です。これにより、AIはもっと効率的に、そして人よりも少ない修正で、さまざまな作業ができるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "summary": "AIがコンピューター操作で失敗したとき、問題は「作業そのもの」か「操作方法」のどちらか分かりにくかった。そこで、ゲーム操作などでのAIの能力を測る新しいテスト「ScreenPlay」が作られた。これにより、AIが「どうやって」操作したかではなく、「何を」達成できたかがより明確に評価できるようになる。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "summary": "AIと論理的な計算を組み合わせる新しい方法が提案されました。これまでは、AIが文章を理解しても、計算の途中で論理的なつながりが失われてしまうことがありました。新手法は、AIが文章の意味を正確に記録し、計算がうまくいかない時にその記録を使って論理的なつながりを回復させます。これにより、AIの理解力と計算の正確さを両立させ、より高度な問題解決が可能になります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "summary": "AIが難しい問題に取り組むとき、思考の過程（「Chain-of-Thought」）を詳しく示すことで、AIの行動をチェックしやすくなると期待されていました。しかし、実際には、思考過程が複雑になるほど、かえってAIの行動をチェックするのが難しくなる場合があることがわかりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "summary": "AIが数学の問題解決モデルを作る技術を正しく評価するために、新しい「MPMMine Leaderboard」という仕組みが作られました。これにより、色々なAIの性能を公平に比べ、どれが優れているかが分かりやすくなります。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.23039",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "summary": "AIが将来の移動ルートを予測する新技術「H2MTP」が登場しました。GPSデータが少ない場所でも、より正確にルートを予測できるのが特徴です。\n\nこの技術は、場所の広さに合わせて情報を整理し、細かい道でも迷わず、曲がりくねった道でも正確に予測できるようになりました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.23073",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "summary": "AIが文章を作る時、前の単語の情報を次の単語にうまく引き継ぐ新しい方法（DLSP）が開発されました。これにより、AIの賢さが上がり、より自然な文章が作れるようになります。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.23076",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+      "summary": "AIが賢くなるための新しい方法「GaussW」は、AIの重み（学習の強さ）を調整する際に、重みが分布の中でどれくらい珍しいか（zスコア）を見て、それに合わせて学習の進み具合を変えます。この方法で、一部のAIでは学習が速くなる可能性が示されました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.23077",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "One-Shot Collaborative Learning via Generative Data Synthesis",
+      "summary": "AIが賢くなるにはたくさんのデータが必要ですが、それを集めるのは大変です。そこで、端末ごとのAIが作った「データのもと」をサーバーに送って、サーバーが新しいデータを作ってAIを賢くする、新しい方法が提案されました。これにより、通信の無駄を減らし、バラバラなデータでもAIの性能を高めることができます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.23079",
+      "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "企業がAI（人工知能）を使って、新しいアプリ（ソフトウェア）の安全性を早くチェックするテストを始めました。これにより、開発者は「どこに注意すべきか」が分かりやすくなり、安全なアプリをより早く作れるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "AIが文章を理解したり作ったりする（トークン化）技術が、より速く、正確になり、どんな場所でも使えるようになりました。この進化で、AIがもっと賢く、色々な場面で活躍できるようになることが期待されています。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published": "2026-12-16T00:00:00.000Z"
+    },
     {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "NVIDIAが開発したKumo-Labsは、表形式のデータ（表計算ソフトのようなデータ）をLLM（文章を作るAI）で扱えるようにする画期的な技術です。これにより、AIが複雑な表の情報を理解し、そこから予測や分析を行う能力が格段に向上します。",
@@ -689,118 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2612.04441",
       "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "summary": "AIに会社での仕事を任せるための新しいテスト「ORGWorld」ができました。これは、AIが自分で考え、同僚と協力して、一日中仕事をこなせるかを調べるものです。現状のAIはまだ難しく、優秀なAIでも半分くらいしか成功しないため、もっとAIの能力を上げる必要があることがわかりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.04464",
-      "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "summary": "AIが使える道具を制限するとき、間違って禁止された道具を使ってしまったり、できないことをできると約束してしまう問題がありました。新しい「TagOut」という技術は、AIに「この道具は使えないよ」と分かりやすく伝えることで、これらの間違いを防ぎます。これにより、AIは安全に、そしてより賢く指示に従えるようになります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.04470",
-      "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierraという会社が、AI（コデックス）を使って、3ヶ月かかる仕事をわずか2日で終わらせました。このAIは、社員が質問の答えを見つけたり、会議の準備をしたり、プログラムを作ったりするのを手伝う、社内システムを作るのに役立ちました。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "「Qwen 4」という新しいAIが登場しました。これは、スマホやパソコンなど、普段使っている機器上で動く、賢いAIです。これにより、インターネットにつながっていなくても、より速く、安全にAIの機能を使えるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/qwen4",
-      "published": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "AI（人工知能）との会話中に、AIに与える指示を途中で変更できるようになりました。これにより、AIはより柔軟に対応でき、会話の流れを保ったまま、途中で新しい指示やツール（AIにできること）を追加できます。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "published": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Googleが2026年11月に発表したAIの最新情報です。AIがさらに進化し、私たちの生活をより便利にするための新しい技術が紹介されています。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "published": "2026-12-03T17:00:00.000Z"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "「Molmo 3」という新しいAIが、写真の中のモノを立体的に理解できるようになりました。これにより、AIが現実世界をより深く知り、説明できるようになるのです。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "published": "2026-12-03T15:55:32.000Z"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "2026年のクリスマスの買い物、旅行、料理のアイデアについて、AI「Gemini」が予測しています。これにより、どんなプレゼントが人気になり、どこへ旅行し、どんな料理が流行るかが分かります。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "Intuit（会計ソフト会社）とOpenAI（AI開発会社）が共同で「NightFalcon」というシステムを開発しました。これは、複雑な仕事の流れ（ワークフロー）を、AIの力で安全に保つためのものです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "How we measure alignment",
-      "summary": "AIが人間の指示をきちんと理解し、それに従うか（アラインメント）を、AIの作成中や使用中に、またAIにわざと間違った指示を出して試す方法で調べています。それぞれの方法でわかることと、限界を説明しています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "法律事務所がAI（人工知能）を活用し、過去の事例を効率的に検索・活用する方法を模索しています。これにより、弁護士は膨大な知識の中から必要な情報を見つけやすくなり、より的確な判断を下せるようになります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published": "2026-12-03T08:00:00.000Z"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "スマートフォンなどの小さなコンピューターでも、写真を見て理解できるAI（Vision-Language Models）が開発されました。これは、これまでのAIよりもずっと小さく、より身近な場所でAIが使えるようになる、という点で新しいです。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "published": "2026-12-03T05:01:31.000Z"
-    },
-    {
-      "title": "Bipartite Edge Recovery in Formalized Mathematics",
-      "summary": "AIが数学の論文をコンピューターが理解できる形に翻訳する際、元の文章と翻訳された文章が同じ意味かを確認するのが難しいという課題がありました。この研究では、AIがその確認作業を助ける新しい方法を開発しました。これにより、AIによる数学の翻訳作業がより正確で効率的になることが期待されます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.02458",
-      "published": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "summary": "量子コンピューターの計算方法を応用し、AIが長い文章を覚える際の計算量を大幅に減らす新技術「Born Attention」が開発されました。これにより、AIはより速く、少ない記憶容量で、長い文章の内容を正確に理解できるようになります。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.02459",
-      "published": "2026-12-03T05:00:00.000Z"
     }
   ]
 }
