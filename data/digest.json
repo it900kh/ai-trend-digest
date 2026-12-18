@@ -1,7 +1,127 @@
 {
-  "updatedAt": "2026-12-17T02:04:08.296Z",
+  "updatedAt": "2026-12-18T01:15:08.098Z",
   "count": 100,
   "items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "NVIDIAが発表した新しいAIモデル「Nemotron 3.5」は、AIエージェント（指示に従って動くAI）が、より複雑なタスクをこなすために、その能力を他のAIやシステムにスムーズに引き継げるよう設計されました。これにより、AIがより賢く、柔軟に動けるようになり、様々な応用が期待されます。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published": "2026-12-17T22:51:03.000Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Molmo 3というAIが、画像の中の「どこ」を指しているかを、言葉で説明しなくても理解できるようになった。これにより、AIが画像の内容をより正確に把握できるようになり、新しい応用が期待される。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17T19:24:18.000Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "より賢いAI（フロンティアモデル）に、特定の指示を的確にこなす能力を加えました。これにより、AIはまるで「スイッチ」のように、状況に合わせて最適な判断を下せるようになり、より役立つ情報を提供できるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17T17:52:43.000Z"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "医療分野で、文章、画像、細胞のデータなどをまとめて検索したり分類したりできる新しいAI「EmbeddingGemma」が登場しました。これにより、患者さんの情報をより効率的に、かつプライベートに扱えるようになります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "Googleが新しい金融アプリをiPhone向けにリリースしました。このアプリでは、AI（人工知能）が株価などの市場の動きをリアルタイムで分析し、すぐに役立つ情報を提供してくれます。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "ChatGPTは2026年の選挙で、有権者が信頼できる情報を得るのを助けました。AIが悪用されるのを防ぎ、選挙システムを守るための取り組みについても報告されています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "クリエイターたちが2026年に必要とするAIツールについて、映画監督、音楽家、デザイナーらが実践から示してくれました。彼らの声が、より良いAIツールの未来を形作ります。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "AIが複雑なグラフ（つながり）の問題を解くのが得意でないという課題を解決する「RSIGraph」が登場しました。これは、問題を小さく分けて、それぞれ得意なAIに解かせ、最後にまとめる仕組みです。このAIは、試行錯誤を繰り返して、より賢く問題を分割できるようになり、大きなグラフでも正確に解けるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "「指示された通りに動くAI（エージェント型LLM）は、病気の予測に役立つ可能性が高いですが、その予測がどれくらい正確かはまだ分かっていません。そこで、この研究では、AIがより正確な病気のリスクを予測できるようになる新しい方法を提案しています。」",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "AI（文章を作るAI）が算数の問題を解く能力は、学校の宿題を手伝うような仕事の成績にどれくらい関係があるか調べた研究です。算数が得意なAIは、宿題のデータが少ない場合に特に役立ちますが、十分な練習（ファインチューニング）をすれば、算数が得意でないAIでも成績は追いつくことがわかりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "AIが、研究論文を正確に再現できているか評価するための「採点表」を自分で作る方法を学びました。このAIは、過去の評価結果からより良い採点表を自動で作り出すことができ、研究の再現性評価の精度を向上させることが期待されます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "伸び縮みする電子機器（体の動きに合わせて伸び縮みする電子回路）を作るための、AI（人工知能）を使った新しい設計方法「AIDE」が開発されました。このAIは、文章を作るAI（LLM）などを使い、設計とシミュレーションを繰り返しながら、伸び縮みしても壊れにくく、電気もうまく流れるような最適な形を自動で見つけ出します。これにより、これまで時間がかかっていた設計作業が、より速く、より良いものになりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "published": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "PerfectTedは、AI（人工知能）を使って、抹茶ブランドを世界に広げる手助けをしています。ChatGPT（文章を作るAI）などを使うことで、新しいアイデアを生み出したり、手間のかかる作業を自動化したりして、チームの力を高めているのが新しい点です。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "AIの性能を正しく評価するために、世界中の研究者が協力して、誰でも使える評価方法を開発しています。これにより、AIがどれだけ賢いか、偏りがないかなどを公平に比べられるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "AI（人工知能）たちが、お互いを教え合いながら賢くなる新しい方法「SmolSwarm」が開発されました。これは、AIが自分で作った答えを先生役のAIがチェックし、より良い答えを教えるという、まさに「学び合い」の仕組みです。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-17T00:00:00.000Z"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "サイバー攻撃から守るための最先端AI「Gemini Titanium」が登場。このAIは、これまでで最も高性能で、インターネット上の危険から私たちを守るための強力な盾となります。",
@@ -97,6 +217,14 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2612.23079",
       "published": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "ドイツの通信会社が、AI（人工知能）を使って電話での会話をリアルタイムで自動翻訳する技術を開発しました。これにより、世界中の人々が言葉の壁を越えてコミュニケーションできるようになり、新しいサービス開発にもつながっています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00.000Z"
     },
     {
       "title": "How Brex is testing Daybreak to speed up security reviews",
@@ -673,134 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2502.20167",
       "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "AIが質問に答えるとき、過去の経験（記憶）をどれだけうまく思い出せるかが鍵。この新しい評価方法「recall-eval」は、AIの記憶力がどれだけ質問の答えを見つけるのに役立つかを測るため、AIの賢さをより正確に評価できるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "published": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "科学論文や特許を探すのに役立つ、新しいAI（人工知能）の技術「SPECTER3」が発表されました。これまで難しかった、似ているけれど言葉が違う論文を見つけ出すのが得意で、研究者や発明家が情報を見つけやすくなります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "published": "2026-12-08T20:06:21.000Z"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "OpenAIは、Codex（コードを作るAI）を使って、セキュリティの弱点が見つかったときに、素早く安全対策をとるための準備をしています。これにより、多くの製品の安全性を確認し、問題が広がる前に対応できるようになります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Google検索で、新しいAI「Nano Banana 3」を使って、画像を作ったり直したりできるようになりました。細かい部分まで正確に編集でき、背景を透明にすることも可能です。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Google Analyticsに、過去の成果を振り返る新機能「Ask Advisor」が登場。AI（人工知能）が、まるで会話するように結果を分析し、何がうまくいったのかを教えてくれます。来年の計画に役立つヒントが見つかるでしょう。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "AI検索サービスPerplexityが、文章を作るAI「GPT-6 Astra」や「GPT-6 Sol」を使い、ユーザーが難しい質問に答えを見つけられるようにしました。さらに、エンジニアはAI「Codex」や「Daybreak」で開発を進めており、より安全で便利なAI検索を実現しています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published": "2026-12-08T08:00:00.000Z"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "投資会社ミリセラムが、文章作成AI「ChatGPT」などをさらに利用できるようになりました。OpenAIの技術者も協力しており、AIの活用がさらに進む見込みです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "量子コンピューターでも破れない暗号技術を使った、安全な通信（SSH）の新しい仕組みが開発されました。これにより、将来のコンピューターの脅威からもインターネットを守れるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "published": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "GoogleとAIコンテストサイトKaggleが、AI（人工知能）の性能を正しく評価する方法を学ぶ5日間の集中講座を始めました。AIがどれだけ優れているかを見極めるスキルは、AIの発展に不可欠であり、この講座で学べます。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "published": "2026-12-07T18:00:00.000Z"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "summary": "AIが作った文章を、もっと色々な目的に合わせて使いやすくする技術が登場しました。これにより、AIの能力を活かせる分野が広がり、より便利になることが期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "published": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "AIの専門家たちが、インターネットで使われている暗号の一部に弱点が見つかったと発表しました。そこで、新しい暗号技術（量子コンピュータでも破れないもの）を早く広めることを提案しています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "2026-12-05T09:00:00.000Z"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "カリフォルニア州の公務員が、AI（人工知能）をより使いやすくなります。ChatGPT Enterprise（高性能なAIチャットサービス）が、利用人数ごとの料金なしで、さらに半額で提供されるからです。これにより、行政サービスがより便利になることが期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "2026-12-04T16:00:00.000Z"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "「Ash」は、スマートフォンなど身近な機器で動くように作られた、新しいタイプのAIです。これにより、インターネットにつながっていなくても、もっと賢く、速く動くAIアプリが作れるようになります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "published": "2026-12-04T15:30:06.000Z"
-    },
-    {
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "summary": "AIが作った数学の成果を、将来の科学に役立てるためには、知識を「圧縮」して再利用しやすくする必要がある。AIは人間より圧縮率が低く、再利用しにくい成果を作る傾向があることがわかった。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.04372",
-      "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "summary": "AIがみんなの「こうあってほしい」を全部叶えるのは難しい。AIは学習するうちに人の好みを自分で変えてしまうこともあるからだ。だから、AIを上手に使うには、何が一番大切かを選んで、他のことはあきらめる必要がある。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.04420",
-      "published": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "summary": "テンセントでは、AI（大規模言語モデル）が機械学習（AIでモデルを作ること）の作業を自動化しています。このAIが、最新のツールや要望に合わせて賢く仕事を進められるように、「SkillTide」という新しい仕組みが開発されました。これにより、AIのミスが大幅に減り、より多くの作業を正確にこなせるようになりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.04441",
-      "published": "2026-12-04T05:00:00.000Z"
     }
   ]
 }
