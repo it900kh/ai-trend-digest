@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-18T01:15:08.098Z",
+  "updatedAt": "2026-12-19T01:02:24.618Z",
   "count": 100,
   "items": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Googleは、AI（人工知能）が自分で考えて行動する「エージェンティック時代」の幕開けに向けて、研究を大きく進めました。これにより、私たちの仕事や創造、問題解決の方法が変わり始めています。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "AI（人工知能）が自分で実験を考える時、人間がちゃんとチェックしているかを調べる方法をOpenAIが開発しました。AIの判断を人間がどれだけ正確に理解し、指示できるかを知ることが、AIの安全で信頼できる研究に大切です。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00.000Z"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "ChatGPTの画面が、より賢く、使いやすくなった秘密は、新しい表示方法と、それを動かす仕組みにあります。これにより、AIがより複雑な指示を理解し、スムーズに画面を操作できるようになり、まるで人間が操作しているかのような体験を提供します。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "ChatGPTが、話しながら映像もリアルタイムで見たり聞いたりできるようになりました。これにより、まるで人間と話しているかのように、より自然なやり取りができるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "アラビア語の音声認識（話された言葉を文字にすること）で、新しいAIモデル「Nemotron 3.5」がすごい性能を見せました。特に、AIに指示する言葉（プロンプト）をアラビア語にすると、精度がぐっと上がることが分かり、言語がAIの性能に大きく影響する重要性を示しました。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13.000Z"
+    },
+    {
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "summary": "薬の副作用報告の重複を見つけるAI（vigiTwin）が開発されました。これにより、誤った報告の特定精度が上がり、より正確な調査につながります。重複を見逃すことが減り、安全な医薬品開発を助けることが期待されます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "published": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "summary": "AI（人工知能）の指示を出す「指示の出し方」を、AIの性能を変えずに調整する方法が研究されました。これまでの方法では、指示を何度も試すと、うまくいかない場合があることがわかりました。そこで、AIがたくさんの回答を試す中で、より指示に従いやすくなるように調整する新しい方法が開発され、失敗する確率が大幅に減りました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "published": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "summary": "AI（人工知能）が、会社で使われる記録を読んだり、仕事の道具を使ったり、指示なしで行動したりできるようになってきました。これは、AIが「アシスタント」から「同僚」へと進化していることを示しています。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "published": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "summary": "AI（人工知能）がどれだけ早く進化しているか、そしてAI開発競争が価格をどれだけ下げているかを調べるために、実際に仕事でAIを使ってもらい、その成果を科学的な方法で検証する実験を行いました。その結果、AIができる仕事が増え、競争によってAIの性能は短期間で普通の価格になってしまうことがわかりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "published": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "お金の相談会社がAI（人工知能）を使い、書類仕事の自動化や、問題が大きくなる前の発見に役立てている。ChatGPT（文章を作るAI）やCodex（コードを作るAI）などを活用し、より良いサービスを目指している。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "AIがコードのチェックを速く、そしてより少なく済ませられるようになりました。新しいAI（GPT-6）は、プログラムのミスを見つける精度が上がり、人間がそれを直す割合も増えたため、開発の質が向上すると期待されます。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "AIがプログラムを書くのを助ける新しい方法が開発されました。これで、AIはより賢く、色々なレベルでコード作成を手伝えるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00.000Z"
+    },
     {
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "summary": "NVIDIAが発表した新しいAIモデル「Nemotron 3.5」は、AIエージェント（指示に従って動くAI）が、より複雑なタスクをこなすために、その能力を他のAIやシステムにスムーズに引き継げるよう設計されました。これにより、AIがより賢く、柔軟に動けるようになり、様々な応用が期待されます。",
@@ -705,102 +801,6 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "published": "2026-12-09T17:00:00.000Z"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "マツダとOpenAIがAI（人工知能）を使って車のデザインを新しく考えています。AIが車の部品がどれだけ安全か、空気をどれだけスムーズに流せるかなどをシミュレーションで試してくれるので、もっと良い車を作るための研究が進むことが期待されます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published": "2026-12-09T16:00:00.000Z"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "summary": "ChatGPTのようなAIが、質問に答えるためにどれくらいの水や電気を使うのか、新しい研究でわかりました。これは、AIが社会にもたらす影響を考える上で大切な情報です。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published": "2026-12-09T09:00:00.000Z"
-    },
-    {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "summary": "医療現場でAI（文章を作るAI）を使うには、正確さと患者に寄り添う優しさを両立させることが大切です。この研究では、AIの安全性を測る新しい評価方法を開発し、5つのAIを試した結果、ChatGPT-5.5などが安全で温かい対応ができることを示しました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "summary": "AI（文章を作るAI）に、電子回路の設計を任せるとどうなるか調べた実験。AIは回路を改善しようとしたものの、期待通りの結果は得られず、回路の遅延を完全に解消することはできませんでした。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "summary": "送電線の保守作業で、ドローンが撮影した写真だけでは不十分。AIが写真から故障を見つけ、部品情報や危険度などを結びつけて、より確実な作業指示を出す新しい技術が開発されました。このAIは、写真、専門知識、物理シミュレーションを組み合わせて、指示がどこから来たのか追跡できるのが特長です。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "summary": "AI（文章を作るAI）が、ハードウェアの設計ミスを見つける際に、どこでつまずくかを分析しました。新しい方法「CLAD」を使うと、AIが問題の場所を特定し、設計の仕組みを理解して、解決するためのヒントを生成します。これにより、これまで見つけられなかった設計ミスの証拠を見つけられるようになりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "summary": "AIが提案した行動を、そのまま実行するか、修正させるか、さらに高度なAIに任せるかを賢く判断する新しい仕組みが開発されました。これにより、重大なミスを減らしつつ、AIの成功率も維持できる可能性が示されました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Demystification of Few-shot and One-shot Learning",
-      "summary": "少ない例からAIが賢くなる「Few-shot」「One-shot学習」の仕組みを、数学的に解き明かしました。これは、AIが少数のデータからでも新しいことを学べる理由を説明し、実用化への道を開く重要な発見です。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2104.12174",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL",
-      "summary": "AI（人工知能）の学習方法について、より賢く、安全に学べる新しい仕組みが提案されました。オンライン学習では、AIが積極的に新しいことを試せるようになり、オフライン学習では、限られたデータからでも安全に学べるようになります。これにより、AIの学習効率と安全性が向上し、様々な分野での活用が期待されます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2305.18258",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Generalized Decision Rules for Short- and Long-Term Storage Management in Power Systems",
-      "summary": "電力システムで、再生可能エネルギーをうまく使うには「蓄電池」の管理が大事。でも、今までのやり方だと複雑な計算が必要で時間がかかりました。そこで、この研究では「蓄電池の操作を賢く決める新しいAI」を開発。これにより、より速く、そして性能の良い蓄電池管理が可能になったのが新しい点です。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2405.14973",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
-      "summary": "データに隠された複雑な関係を少ない情報量で表現できる「双曲空間」でのAI（機械学習）が、もっと賢く、効率的になるための新しい数学的な考え方が提案されました。これにより、AIがより少ないデータで物事を理解し、計算も速くなることが期待されます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2501.06934",
-      "published": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "title": "Representations for Calibrating Uncertainty",
-      "summary": "AIが、自信を持って「わからない」と言えるようになるための新しい方法が見つかりました。これにより、AIの予測がどれくらい正しいか判断しやすくなり、AIを安全に使うために役立ちます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2502.20167",
-      "published": "2026-12-09T05:00:00.000Z"
     }
   ]
 }
