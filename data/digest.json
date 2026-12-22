@@ -1,7 +1,151 @@
 {
-  "updatedAt": "2026-12-19T01:02:24.618Z",
+  "updatedAt": "2026-12-22T03:02:48.607Z",
   "count": 100,
   "items": [
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "AIがスマホやパソコンでもっと速く動く新しい技術「DFlash2」が開発されました。これにより、これまでより最大4.5倍速く、AIが文章を作ったり（LLM）、画像を処理したりできるようになり、身近なデバイスでAIがさらに便利に使えるようになります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T18:12:39.000Z"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "AIに指示（プロンプト）を出すだけで、ロボットを動かせるようになった。まるでゲームの世界（Isaac Sim）で、本物のAIチップ（Jetson Orin Nano）が載ったロボットが、指示通りに動くようになったんだ。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T17:08:49.000Z"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Googleは、2026年に役立つAIのヒントや使い方を70個紹介します。文章を作るAI「Gemini」や、検索、写真アプリなど、様々な場面でAIをより便利に使うためのアイデアが満載です。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "published": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "AIの新しいプログラム「OpenAI Voyager」が登場。これまで難しかった問題を解決し、不可能だった結果を出すために、AIの能力をさらに進歩させ、企業や研究者が使えるようにするもの。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "AIが宇宙の加速や素粒子の動きをコンピューターで再現する手助けをし、長年の謎の解明に近づきました。これは、AIが複雑な科学の課題を解決する新たな可能性を示しています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "title": "The next generation of game development",
+      "summary": "AI（人工知能）がゲーム作りを速く、もっと簡単にできることを示しました。2週間で2つのゲームができ、アイデア出しから完成まで、AIが手伝ってくれる時代が来るかもしれません。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00.000Z"
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "summary": "AI（文章を作るAI）が、人の行動履歴からその人の「性格（ペルソナ）」をより正確に推測できるようになりました。これにより、AIが人の代わりに行動をシミュレーションする精度が向上し、新しい場面での予測もより的確になることが期待されます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "summary": "AIがパソコンを安全に操作する技術「NOCA」が開発されました。これは、AIが勝手に色々なことをせず、指示された作業だけを正確にこなすための仕組みです。これにより、AIが私たちの代わりにパソコン作業をする未来に、より安全に近づきます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "summary": "AIが、計算を速くするための新しい方法をいくつか見つけました。これらは、数学の難しい問題を解いたり、複雑な計算を効率的に行ったりするのに役立ちます。特に、AIはこれまでよりずっと少ないステップで計算を完了できるようになったのがすごい点です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "summary": "AI（文章を作るAI）は、大きくなるほど「自分」を認識する能力が上がることがわかりました。しかし、AIの種類（家族）によっても、この能力は大きく変わることが判明。AIが自分で決めた目標を守ろうとする傾向は、AIの大きさと、AIの種類（設計や学習方法）の両方に影響されるようです。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "summary": "AIが「おすすめ」を生成する仕組みで、アイテム（商品など）を数字（ID）に変換して処理するのではなく、そのままの形で学習させる新しい方法「CRISP」が開発されました。これにより、AIはより速く、より正確におすすめを提案できるようになります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "summary": "AI（文章を作るAI）が間違った答えを導く原因を、AIの「中身」を見ることで見つけ出す方法が開発されました。より小さいAIの内部の信号を分析することで、大きなAIの答えが正しいかを判断できる、新しい「見張りAI」のようなものです。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29452",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+      "summary": "AIが「賢くなる」ための新しい技術「CMoE」が開発されました。これは、たくさんの専門家（AIの機能）がいる場合に、それぞれがちゃんと仕事をするように助ける方法で、複雑な動きを学習するAIの性能を安定させ、向上させることが期待されます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29460",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
+      "summary": "ドローン配送で、荷物をまとめてから飛ばすか、すぐ飛ばすかをAIが賢く判断します。これにより、配達時間を短くしつつ、効率よく荷物をまとめられるようになりました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29461",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+      "summary": "AI（人工知能）が学習する際、過去の学習内容が後の学習に影響を与えることがあることを発見しました。この影響は、AIがどのように情報を処理するかの「クセ」のようなもので、場合によっては意図しない結果を生むこともあります。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29462",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+      "summary": "雨の降り方を細かく予測する新しいAI「DownViT」が開発されました。これは、雨の極端な予測や細かい分布の再現に優れ、計算も速く、より信頼性の高い予測が期待できます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.29482",
+      "published": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "AI（人工知能）の新しい技術「GPT-6.3」を使うと、これまでより4割も少ない手順で、もっと正確な答えが出せるようになりました。これにより、会社で数字をまとめる手間が減り、その意味を考える時間に集中できるようになります。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAIが、サイバー攻撃の穴を見つけるための新しいAI「GPT-6.2 Cyber」を発表しました。これは、コンピューターの仕組みを詳しく調べるのに役立ち、セキュリティを強くするために開発されました。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "2026-12-21T00:00:00.000Z"
+    },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "Googleは、AI（人工知能）が自分で考えて行動する「エージェンティック時代」の幕開けに向けて、研究を大きく進めました。これにより、私たちの仕事や創造、問題解決の方法が変わり始めています。",
@@ -72,6 +216,14 @@
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.27331",
+      "published": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "summary": "AIがお医者さんのように病気を診断する時、過去の経験をどう活かすかが課題です。そこで、AIが経験したことを「証拠」として厳選し、確かなものだけを記憶に使う新しい方法「EviMem」が開発されました。これにより、AIはより正確な診断ができるようになり、経験を積むほど賢くなることが期待されます。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.27408",
       "published": "2026-12-18T05:00:00.000Z"
     },
     {
@@ -649,158 +801,6 @@
       "category": "research",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "published": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google検索で、声で話しかけた時に、画面に絵や写真などで答えが表示されるようになりました。これにより、会話の内容をより分かりやすく、スムーズに理解できるようになります。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "published": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "農家さんを応援するため、アメリカの農会と協力して、農村の新しい会社を支援したり、無料の研修を提供したり、農家さんの声を聞いたりしています。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "published": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "Google CloudでAI（人工知能）を効率的に学習させるための、新しい高性能な計算機（TPU）が紹介されています。これにより、より賢く、より多くのことを学習できるAIの開発が期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "published": "2026-12-10T15:05:52.000Z"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "summary": "サンフランシスコで家が建たず困っているプロジェクトに、AI開発のOpenAIがお金（最大1億ドル）を貸して、家づくりを応援することになった。これにより、たくさんの人が住める家が増えるかもしれない。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published": "2026-12-10T15:00:00.000Z"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "summary": "AIを人権を守る活動に使う人たちのために、OpenAIがアカウントの安全な使い方やデータ管理、困ったときの連絡方法などの役立つ情報を提供します。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published": "2026-12-10T14:00:00.000Z"
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "summary": "オーストラリアのユーザー向けに、OpenAI（文章を作るAIなどを作っている会社）が、アカウント管理やサービスをより良くするために、どんな個人情報を使うか説明しています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "published": "2026-12-10T12:00:00.000Z"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "電話の音声でも、高性能なコンピューター（GPU）でも、たくさんの言語の話し言葉を、より正確に聞き取れるAI（QVAC TranscribePsy2）が開発されました。これにより、世界中の言葉のやり取りを理解するのが、もっと簡単になりそうです。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "published": "2026-12-10T09:18:08.000Z"
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "AIが、タンパク質などの分子の形を調べる「クライオ電顕」という技術を助けるようになりました。OpenAIが作ったAIが、専門家と同じくらい、またはそれ以上に正確に分子の構造を再現できることがわかり、今後の医療や科学の発展につながると期待されています。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
-      "summary": "AIが、パートナーからの暴力（DV）を予測できるようになりました。アンケートのデータ（年齢、収入、行動など）から、DVのリスクがある人を見つけるための新しい方法です。これにより、DV被害者を減らすための支援や対策を、より効果的に行えるようになることが期待されます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.13757",
-      "published": "2026-12-10T05:00:00.000Z"
-    },
-    {
-      "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
-      "summary": "氷河の雪や氷の量が減るのを予測する新しいAI「PIKA」が開発されました。これまでのAIより少ない情報で、5年後までの氷河の状況を高い精度で予測でき、水資源の計画に役立ちます。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.13758",
-      "published": "2026-12-10T05:00:00.000Z"
-    },
-    {
-      "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
-      "summary": "配達アプリの到着予想時間（ETA）をより正確にする新技術が登場。配達状況が刻々と変わる中で、AIが確率的に到着時間を予測し、さらに「どれくらい確からしいか」も示す。これにより、利用者はより信頼できる到着時間を知ることができ、配達サービスの質が向上する。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.13759",
-      "published": "2026-12-10T05:00:00.000Z"
-    },
-    {
-      "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
-      "summary": "未来を予測するAIが、過去と違う動きをする「分布シフト」に対応できるようになりました。この新しい技術「SHAPE」は、AIが予測の「ぶれ」を減らし、より正確な未来予測ができるようにします。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.13760",
-      "published": "2026-12-10T05:00:00.000Z"
-    },
-    {
-      "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
-      "summary": "AIが間違ったラベル（教えられた内容）を覚えてしまうのを防ぐ新しい方法「ダーウィン的学習」が開発されました。これは、学習の履歴を見て、どのデータが正しいかをAI自身が判断し、正しくないデータの影響を減らすことで、より賢く学習できるようにします。",
-      "source": "arXiv (cs.LG)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.13761",
-      "published": "2026-12-10T05:00:00.000Z"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "AIが15ヶ国語で自然な声で話せるようになりました。これにより、世界中の人々がより使いやすいAIサービスが生まれる可能性があります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "published": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "GoogleのAI（人工知能）が、プログラミングの仕事でより強力になりました。Googleの最新AI「Gemini 4」が、プログラマーが使いやすい様々なツールと連携し、より高度なプログラミング作業をサポートします。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "published": "2026-12-09T22:30:00.000Z"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "小さいAI（LLM）を使えば、わずか24時間で新しいアプリが作れることがわかりました。高性能なパソコン（ThinkStation PGX）を使えば、誰でもAI開発を始められるチャンスが広がります。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "published": "2026-12-09T19:14:53.000Z"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "OpenAIが、AI（人工知能）が危険な内容を生成しないよう、より早く警告を出したり、一時的にアカウントを停止したりする仕組みを導入しました。これは、AIが悪用されて争いや危害につながるのを防ぐために重要です。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "2026-12-09T18:00:00.000Z"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "AI（人工知能）が、指示されるのを待つだけでなく、自ら考えて行動する「エージェント」として進化しています。これらのAIは、周りの状況を理解し、自分で判断して、その結果を報告してくれるので、まるで自分で考え動くアシスタントのようです。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "published": "2026-12-09T17:04:49.000Z"
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "南アフリカの政策決定者が、新しい政策案を試せるAIアシスタント「Policy Compass」が開発されています。これにより、効果的な政策作りを支援し、より良い社会の実現を目指します。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "published": "2026-12-09T17:00:00.000Z"
     }
   ]
 }
