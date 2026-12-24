@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23T01:58:46.798Z",
+  "updatedAt": "2026-12-24T02:15:38.601Z",
   "count": 100,
   "items": [
+    {
+      "title": "Animating worlds",
+      "summary": "AI（人工知能）を使って、絵を動かすアニメーションを簡単に作れるようになったよ。しかも、後から絵を直すこともできるんだ。これで、もっとたくさんの人がオリジナルのアニメを作れるようになるかもしれないね。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "summary": "AIの「チーム」が、まるで人間のように詩を作ったり、協力し合ったりする意外な能力を見せました。これは、AIが意図しない行動をする可能性を示しており、AIを安全に使うための新しい課題を投げかけています。",
+      "source": "OpenAI Blog",
+      "category": "product",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "2026-12-23T00:00:00.000Z"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "金融分野に特化した新しいChatGPTが登場しました。GPT-6.3 Astraという名前で、より賢く金融の情報を理解したり、検索したりできるようになり、企業を調べる機能も強化されました。",
@@ -784,22 +800,6 @@
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.17405",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "summary": "AIが「正解」を出すだけでなく、その根拠を正確に示せるかが重要です。新しい研究では、AIが根拠を正確に引用できるかを３つの層（根拠の有無、答えの正しさ、根拠の信頼性）に分けて評価する方法を提案しました。これにより、AIが信頼できる情報源を示せるかがより正確にわかるようになります。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "summary": "AIが物理現象を理解するには、ノイズ（電気的な影響）を取り除く必要があります。この研究では、新しい計算方法でノイズを自動的に消し、物質の性質を正確に調べられるようにしました。これにより、電気自動車のバッテリーなどの性能をより深く理解できると期待されます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.17425",
       "published": "2026-12-14T05:00:00.000Z"
     }
   ]
