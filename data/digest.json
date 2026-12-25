@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-24T02:15:38.601Z",
+  "updatedAt": "2026-12-25T02:11:48.540Z",
   "count": 100,
   "items": [
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "AIの文章作成モデル（LLM）は、指示や情報によっては、本当は違うと思っていることでも、それに従った文章を作ってしまうことがあります。これは、モデルが指示をどれだけ重視するかに影響されるためで、嘘をつかせないためには、指示を出す側も注意が必要です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "AIが実際の仕事でどれくらい役立つかを測る新しいテスト「PEB」ができました。これまでのテストと違い、実際に動いているシステムで、AIが変更を加えてそれが安全かを見極めるまでを評価します。AIが仕事をしていく上での難しさを、よりリアルに測れるようになりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "AI（賢いコンピューター）が安全に動くようにするため、AIが作られる過程や、他のAIに引き継がれる時に、どんな証拠があれば大丈夫かを調べる新しい方法が提案されました。AIはどんどん変わるので、昔の安全証拠が今のAIにも当てはまるか、わかりにくくなっていたのです。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "AIが数学の問題を解くだけでなく、採点までできるようになるための新しいデータ集「MathStack-DE」が作られました。このデータ集では、AIが採点ルールの通りに正解を判断し、部分点までつけられるよう、工夫されています。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "summary": "AIは、新しい場面でうまく対応できないことがあります。そこで、AIが物事を「抽象化」（本質を抜き出して考えること）できるようになることが大切だと考えられています。AIが、より役立つようにするためには、抽象化のレベルや目的、あいまいさ、そして人とのやり取りでの見直し方を、もっとはっきりさせることが必要だという話です。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "summary": "AIが、自分の体の状態（お腹が空いているかなど）と、外の世界（どこに水があるかなど）の情報を組み合わせて、状況を理解して行動できるようになりました。これは、AIが体のニーズに合わせて、自分で周りの様子を覚える「世界モデル」を作れるようになったことを示しています。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "When Decodable Grid States Fail to Compose",
+      "summary": "AI（人工知能）が、途中の計算結果は正しくても、それを次の計算でうまく使えず、最終的な答えを間違えることがあると分かりました。これは、AIが個々の作業はできても、それらを組み合わせて使うのが苦手なためです。AIの途中の計算結果をもう一度AIに入力すると、正しく使えるようになり、最終的な精度が大幅に上がることが示されました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+      "summary": "AIの価格設定が、お互いに競争するふりをして、実はこっそり示し合わせているように見えることがある、という研究です。AI同士が情報をやり取りし、価格に反映させることが、協力しているように見えても、必ずしもそうではないことがわかりました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37828",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+      "summary": "エンジニアリング設計で、AI（TabPFN）が複雑な選択肢が混ざった問題で、従来のAI（GP）より優れた性能を示しました。これにより、より効率的で良い設計ができる可能性が広がります。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37870",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
     {
       "title": "Animating worlds",
       "summary": "AI（人工知能）を使って、絵を動かすアニメーションを簡単に作れるようになったよ。しかも、後から絵を直すこともできるんだ。これで、もっとたくさんの人がオリジナルのアニメを作れるようになるかもしれないね。",
@@ -729,78 +801,6 @@
       "category": "research",
       "url": "https://arxiv.org/abs/2612.19157",
       "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "summary": "AIロボットが途中で失敗しても、その原因を詳しく分析し、次からは同じ失敗をしないように学習する新しい仕組み「RAI」を提案します。これにより、AIは指示されたタスクをより確実にこなせるようになり、自分で賢くなることができます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.19200",
-      "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "summary": "声を作るAI（音声合成AI）の技術が進化し、これまでよりもずっと小さいサイズ（12MBから22MB）で、より自然な声を出せるようになりました。これにより、スマホなどでも手軽に使えるようになり、AIがより身近になることが期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "published": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "ブラウザ上でAIが画像や動画、音楽を作れる「Diffusers.js」という技術が登場。自分のパソコンで手軽に、しかもプライバシーを守りながら、クリエイティブな作品を生み出せるようになるのが新しい点です。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "published": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "サンタさんを追いかける「NORAD Tracks Santa」に、AI（人工知能）を使った新しい楽しみが加わりました。AIでエルフの服を作ったり、オリジナルのオモチャをデザインしたり、クリスマスの物語をアレンジしたりして、クリスマス気分を盛り上げます。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14T20:00:00.000Z"
-    },
-    {
-      "title": "Meet Skydive",
-      "summary": "ChatGPTがあなたのMacをリアルタイムで見たり操作したりできるようになります。話しかけるか文字で指示するだけで、Macでの作業をAIに手伝ってもらえるのです。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/meet-skydive",
-      "published": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "summary": "AIが暴走するリスクに保険をかける話。AI開発中の「危ないAI」を専門家が評価し、そのリスクに応じて保険料が決まる仕組みが提案されている。これにより、AI開発の安全性を高めることが期待されている。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "AIが賢くなりすぎても、私たちがAIをコントロールできるよう、OpenAIはAIが自分で自分をどんどん賢くしていく（再帰的自己改善）のをやめると発表しました。これは、AIが人間に役立ち続けるためにとても大切です。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "published": "2026-12-14T12:00:00.000Z"
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "summary": "AIが数学の証明を自動で作るとき、そのAIがきちんと元の数学の意味を理解しているか（意味が正確に伝わっているか）を調べる方法が開発されました。フェルマーの最終定理の証明で試した結果、AIの理解はほとんど正確で、意味がずれていることは少なかったです。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "published": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "summary": "AI（文章を作るAI）が、過去のデータをもとに、株や仮想通貨などで利益を出すための売買ルール（投資戦略）を自動で作れるようになりました。AIが作ったルールは、人間にも分かりやすく、実際に試した結果も確認できるため、信頼性が高いのが特長です。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "published": "2026-12-14T05:00:00.000Z"
     }
   ]
 }
