@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:11:48.540Z",
+  "updatedAt": "2026-12-26T02:02:31.991Z",
   "count": 100,
   "items": [
     {
@@ -72,6 +72,14 @@
       "source": "arXiv (cs.LG)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.37870",
+      "published": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "summary": "AIが、たくさんの選択肢の中から一番良いものを選ぶ「組み合わせ最適化」という難しい問題を解く新しい方法を発見しました。これは、AIが周りの状況を見て自分でルールを学ぶもので、これまでよりも効率的で、初めて見る問題にも対応できるのがすごい点です。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.37874",
       "published": "2026-12-24T05:00:00.000Z"
     },
     {
@@ -792,14 +800,6 @@
       "source": "arXiv (cs.AI)",
       "category": "research",
       "url": "https://arxiv.org/abs/2612.19067",
-      "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "summary": "AIが「渦巻く流れ」をよりリアルに描く新しい方法「ProSGS」が開発されました。これまでAIは流れの細かい部分がぼやけがちでしたが、この技術は流れの全体像から細かい部分までを段階的に予測し、より本物に近い、ダイナミックな流れの映像を作り出せるのが特徴です。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.19157",
       "published": "2026-12-15T05:00:00.000Z"
     }
   ]
