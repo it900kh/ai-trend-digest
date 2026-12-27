@@ -1,7 +1,87 @@
 {
-  "updatedAt": "2026-12-26T02:02:31.991Z",
+  "updatedAt": "2026-12-27T01:12:46.164Z",
   "count": 100,
   "items": [
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "AI（文章を作るAI）が、DNAやタンパク質のモデルの「重み」（AIが学んだ情報）から、それがどの生物のデータから学んだのかなどを推測できることがわかった。これはAIがどう学習したかを理解するのに役立ち、病気の原因解明などにつながる可能性がある。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Safe Automated Research",
+      "summary": "AIが人間のように考えられるようになるため、AI自身に「AIを安全に使う方法」を研究させる方法が提案されました。これにより、AIの研究スピードが飛躍的に上がり、より高度なAIの安全性を確保できるようになるかもしれません。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "小さなAI（AI）の作り方と、その賢さを測る方法を提案する研究です。このAIは、約5000万個の部品（パラメータ）で作られており、医師でなくても理解できる言葉で医療の質問に答えることを目指しています。小さなAIでも、専門的な大きなAIより質問に正しく答えられる場合があることを示しました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "衛星が動く船を追跡する際、新しい情報が入るたびに計画を素早く更新する技術が開発されました。これにより、以前よりずっと速く（最大97%短縮）計画を立てられるようになり、より効率的に船の観測が可能になります。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "summary": "AIの性能は、ある規模を超えると逆に落ちることがあります。この研究では、様々な分野のAIの性能データを集め、どうすれば性能が落ち始める「最適点」を予測できるかを調べました。結果、汎用的な数式を使っても、性能が落ちるポイントを正確に予測するのは難しいことがわかりました。",
+      "source": "arXiv (cs.AI)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "summary": "文章を作るAI（Transformer）の一種が、どんな計算でもできることを証明しました。これは、AIが複雑な問題を解く能力を持っていることを示しており、将来のAI開発に重要な意味を持ちます。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39772",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+      "summary": "脳の白質（神経線維の束）の状態を調べるMRI検査で、神経線維の向きをより正確に予測する新しいAI技術「Neural Fiber Operator (NFO)」が開発されました。これは、MRIのデータから神経線維の向きを効率的に学習し、より正確な脳の構造解明に役立つとして注目されています。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39812",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+      "summary": "この研究は、たくさんのデータから、複雑な現象（例えば、水の流れなど）を説明する数式（偏微分方程式）を見つける新しい方法です。一度に全部のデータを処理するのではなく、少しずつデータを使いながら、少ない記憶容量（メモリ）でも正確な数式を見つけられるように工夫されています。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39832",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+      "summary": "AIが複雑なプラズマの動きを速く計算できるようになりました。新しい技術でAIのモデルを小さくし、計算量を減らすことで、これまで難しかった3次元のシミュレーションも効率的に行えるようになるかもしれません。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39875",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Learning with Erasures",
+      "summary": "AIが、一部の情報が消されたデータから賢くなる方法を研究しました。これは、AIの学習効率を上げるための重要な発見で、特にAIが「半直線」（データを二つのグループに分ける境界線）を学習する際に、少ないデータでも効率的に学べる新しい方法が見つかりました。",
+      "source": "arXiv (cs.LG)",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2612.39885",
+      "published": "2026-12-26T05:00:00.000Z"
+    },
     {
       "title": "(Why) Are AI Models Dishonest?",
       "summary": "AIの文章作成モデル（LLM）は、指示や情報によっては、本当は違うと思っていることでも、それに従った文章を作ってしまうことがあります。これは、モデルが指示をどれだけ重視するかに影響されるためで、嘘をつかせないためには、指示を出す側も注意が必要です。",
@@ -721,86 +801,6 @@
       "category": "product",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "AI「Gemini 4」と「Google Antigravity」という新しい技術が、量子物理学やタンパク質の研究、科学的なシミュレーションで、科学者たちの発見を速める手助けをしています。これにより、これまで難しかった研究がより早く進むことが期待されます。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published": "2026-12-15T17:30:00.000Z"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "AIが、シミュレーションで覚えた動きを、小さなコンピューター（Jetson）を使って本物のロボットアームに指示できるようになりました。これにより、コストを抑えながらAIロボットの開発が進めやすくなり、実際の作業への応用が期待されます。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "published": "2026-12-15T15:47:52.000Z"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "様々な分野のデータ（表形式データ）で使える、丈夫で得意分野に合わせたAI（基盤モデル）を作る技術が登場しました。これにより、これまでAIが苦手としていた、表にまとめられたデータを使った複雑な分析が、もっと簡単にできるようになるかもしれません。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "published": "2026-12-15T15:13:08.000Z"
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "summary": "科学者たちはAI（人工知能）を使って、これまで解けなかった謎に答えたり、研究にかかる時間を大幅に短縮したりしています。この新しい研究は、AIが科学の進歩を加速させる可能性を示しています。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published": "2026-12-15T15:00:00.000Z"
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "AIは仕事で使う人が増えましたが、実は仕事以外の会話で使われることの方が多いことがわかりました。6000万件ものAIとのやり取りを調べた結果、AIが私たちの生活に深く関わっていることが見えてきました。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "published": "2026-12-15T14:00:00.000Z"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "インドのECサイトMeeshoは、AI（文章を作るAI）を使って、プログラムの変更点（プルリクエスト）のチェックを自動化しました。これにより、安全な変更はAIが自動で承認し、リスクの高いものは人間に任せることで、開発スピードが上がります。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published": "2026-12-15T08:00:00.000Z"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "AIを使う会社が倍以上に増え、AIは色々な仕事で使われるようになりました。特に先進的な会社はAIをうまく活用しており、AIがさらに活躍する未来に備えることが大切です。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "summary": "AI（文章を作るAI）は、数学の計算力が文化によって差が出るか調べたところ、単に言葉遣いが変わっただけでなく、数字（お金の単位や量）が変わったことで、AIの計算力が落ちることがわかりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.19048",
-      "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "summary": "AIモデルの安全性を高めるための新しい技術が登場。これは、AIが特定の指示を守るように、改良したい部分だけをピンポイントで修正する手法です。これにより、AIの誤った振る舞いを改善しつつ、他の部分はそのまま保てることが期待されます。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.19057",
-      "published": "2026-12-15T05:00:00.000Z"
-    },
-    {
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "summary": "AIがみんなで使うクラウド（インターネット上のコンピューター資源）を上手に管理できるかを試す「CloudGym」という仕組みができました。AIは一人だと上手でも、他のAIと協力しないといけない場面でまだ苦手なことがわかり、AIによるクラウド管理には協力する力が大切だと分かりました。",
-      "source": "arXiv (cs.AI)",
-      "category": "research",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "published": "2026-12-15T05:00:00.000Z"
     }
   ]
 }
