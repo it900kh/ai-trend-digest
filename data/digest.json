@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-28T01:56:48.910Z",
+  "updatedAt": "2026-12-30T02:27:17.683Z",
   "count": 100,
   "items": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Googleは2026年に、文章を作るAI「Gemini 4」や、あらゆるデバイスで使える「Gemini Omni」、そして「Pixel 11」など、60もの注目のAI技術を発表しました。これはAIが私たちの生活をさらに便利にするための大きな一歩です。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Googleは2026年12月、AI（人工知能）の最新情報を発表しました。これらの新しい技術は、私たちの生活をより便利で豊かにする可能性を秘めています。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "AIの力で2027年の抱負達成をサポート！「AIモード」や「検索ライブ」などが、あなたの目標達成を助けてくれる新しい検索機能を紹介。",
+      "source": "Google AI Blog",
+      "category": "research",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "2026-12-28T16:00:00.000Z"
+    },
     {
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "summary": "AI（文章を作るAI）が、DNAやタンパク質のモデルの「重み」（AIが学んだ情報）から、それがどの生物のデータから学んだのかなどを推測できることがわかった。これはAIがどう学習したかを理解するのに役立ち、病気の原因解明などにつながる可能性がある。",
@@ -777,30 +801,6 @@
       "category": "product",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "published": "2026-12-15T18:00:53.000Z"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Googleが開発したAIエージェント「Google Flow」は、指示（ブリーフ）から短編動画までを一つで作れる画期的なツールです。このAIは、クリエイティブな作業を助け、アイデアを素早く形にするのに役立ちます。",
-      "source": "Google AI Blog",
-      "category": "research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "The judgement bubble",
-      "summary": "AIがどんなに賢くなっても、そのアドバイスを使うかどうかは自分で決めるのが大切だ。AIの提案を鵜呑みにせず、自分の考えを加えながら最終的な判断を下す、人間ならではの「判断」の余地が残されるからだ。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "AIがコンピューターの弱点を見つける新しい方法「ダイナミック・ウィアード・マシン・プログラミング」を開発。これにより、これまで見逃されていたかもしれない、より見つけやすいコンピューターの「穴」が明らかになり、セキュリティ対策に役立つ可能性がある。",
-      "source": "OpenAI Blog",
-      "category": "product",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15T18:00:00.000Z"
     }
   ]
 }
