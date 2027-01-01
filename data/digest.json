@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-31T02:11:00.040Z",
+  "updatedAt": "2027-01-01T02:28:07.490Z",
   "count": 100,
   "items": [
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "AIがインターネット上の公開データ（みんなが自由に使える情報）を見つけやすくなり、AI自身がそのデータを使って賢く活動できるようになります。これにより、AIはもっと身近な問題解決に役立ち、新しい発見やサービスを生み出す可能性が広がります。",
+      "source": "Hugging Face",
+      "category": "product",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published": "2026-12-30T00:00:00.000Z"
+    },
     {
       "title": "60 of our biggest announcements in 2026",
       "summary": "Googleは2026年に、文章を作るAI「Gemini 4」や、あらゆるデバイスで使える「Gemini Omni」、そして「Pixel 11」など、60もの注目のAI技術を発表しました。これはAIが私たちの生活をさらに便利にするための大きな一歩です。",
@@ -793,14 +801,6 @@
       "category": "product",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "published": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "NVIDIAが開発したKumo-Labsは、表形式のデータ（表計算ソフトのようなデータ）をLLM（文章を作るAI）で扱えるようにする画期的な技術です。これにより、AIが複雑な表の情報を理解し、そこから予測や分析を行う能力が格段に向上します。",
-      "source": "Hugging Face",
-      "category": "product",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published": "2026-12-15T18:00:53.000Z"
     }
   ]
 }
